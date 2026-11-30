@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-11-26 18:00 CST",
-    "car": "JB-11744 BYD Yuan PLUS 2022 430KM Premium, 74,000 km",
-    "result": "Telegram COMPLETE — posted to all four channels via @JinbaCarsBot sendMediaGroup (main msgs 61-64, EN msgs 59-62, RU msgs 59-62, ZH msgs 60-63). All four channels 2 subscribers. Facebook PUBLISHED via Page posts create: post_id 122136405861480929 (approved). First Facebook attempt was killed by a VM service restart before the approval card appeared (same failure as 2026-11-24); retry succeeded. Theme stays ev. No price numbers used. TONIGHT 18:30 Threads post should be JB-11744 (same car as today's Telegram post).",
-    "note": "JB-11744 is the next unposted non-duplicate EV (car 685 on jinbacars.com). User did not pick the Petrol SUV switch (Haval H6 JB-11713) before 18:00, so the default EV pick shipped — fifth EV in a row. Not a duplicate: the other Yuan PLUS is JB-11620 (2024 510KM Beyond, 27,000 km). Next unposted EVs: JB-11640 Seagull 2025 Vitality 31,500 km, JB-11620 Yuan PLUS 2024 27,000 km. NEW candidate JB-11909 Dolphin 2021 401km Edition 30,000 km — check against posted JB-11754 (Dolphin 2021 405km Fashion, 44,000 km): different trim and mileage, likely a different car, verify before picking. MERGED 2026-11-26 ~21:00 with WorkBuddy's repo copy (local and repo had diverged again: cron updates local only, WorkBuddy updates repo only). WorkBuddy posted JB-11930 (Qin PLUS) to Threads 2026-11-26 18:41 on its own rotation — it never saw today's Telegram car because the repo state was stale. BACKFILL PENDING to Threads: JB-11764 (Nov 22 Telegram car), JB-11754 (Nov 24), JB-11919 (Nov 25), JB-11744 (Nov 26) — see collab/koda-workbuddy-tasks.md task 3. Root cause: the 18:00 cron writes only the LOCAL state file, so WorkBuddy's 18:30 run reads a stale repo copy and picks its own car instead of the day's Telegram car. Fix proposed to user: make the cron push the merged state file to the repo after each run."
+    "attempted": "2026-11-30 21:24 CST",
+    "car": "JB-11909 BYD Dolphin 2021 401km Edition, 30,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/DgXfZ-QG6uV, verified on profile + post detail showing 6 min ago, 4 photos + full caption.",
+    "note": "last_run.attempted was 2026-11-26 18:00 CST (not today), so per rule used theme-rotation: current_theme=ev, picked newest EV car not in posted/threads_posted/skipped = JB-11909 (site id 706, 2021 BYD Dolphin 401km Edition, 30,000 km, EV). Cars id 713-716 are local-only (not deployed); id 708=JB-11929 skipped, id 707=JB-11919 already posted. Verified detail page + all 4 webp images. Clash core had vanished at start, restarted via start_clash_core.py. Browser MCP tools unavailable this session, used bsk CLI (cooperation protocol) on logged-in Chrome. Clipboard backed up (45 chars Chinese) and restored via PowerShell Set-Clipboard. current_theme rotated ev->petrol-suv."
   },
   "posted": [
+    {
+      "stock": "JB-11909",
+      "model": "BYD Dolphin 2021 401km Edition",
+      "mileage_km": 30000,
+      "posted_at": "2026-11-30 21:24 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgXfZ-QG6uV",
+      "theme": "ev",
+      "note": "Posted 2026-11-30 21:24 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 331 chars, no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted was 2026-11-26, not today). Site id 706, 2021 BYD Dolphin 401km Edition, EV, 30,000 km. Different trim/mileage from posted JB-11754 (405km Fashion 44,000 km) and skipped JB-11630. Verified detail page + 4 webp images. Not in posted/threads_posted/skipped. Verified on profile + post detail: shown 6 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgXfZ-QG6uV. current_theme rotated ev->petrol-suv."
+    },
     {
       "stock": "JB-11744",
       "model": "BYD Yuan PLUS 2022 430KM Premium",
@@ -284,6 +294,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-11909",
+      "model": "BYD Dolphin 2021 401km Edition",
+      "mileage_km": 30000,
+      "posted_at": "2026-11-30 21:24 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgXfZ-QG6uV",
+      "theme": "ev",
+      "note": "Posted 2026-11-30 21:24 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 331 chars, no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted was 2026-11-26, not today). Site id 706, 2021 BYD Dolphin 401km Edition, EV, 30,000 km. Different trim/mileage from posted JB-11754 (405km Fashion 44,000 km) and skipped JB-11630. Verified detail page + 4 webp images. Not in posted/threads_posted/skipped. Verified on profile + post detail: shown 6 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgXfZ-QG6uV. current_theme rotated ev->petrol-suv."
+    },
+    {
       "stock": "JB-11930",
       "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
       "mileage_km": 39000,
@@ -347,7 +367,7 @@
       "theme": null
     }
   ],
-  "current_theme": "ev",
+  "current_theme": "petrol-suv",
   "theme_order": [
     "phev-suv",
     "ev",
