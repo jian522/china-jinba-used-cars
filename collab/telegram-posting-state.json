@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-11-30 21:24 CST",
-    "car": "JB-11909 BYD Dolphin 2021 401km Edition, 30,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/DgXfZ-QG6uV, verified on profile + post detail showing 6 min ago, 4 photos + full caption.",
-    "note": "last_run.attempted was 2026-11-26 18:00 CST (not today), so per rule used theme-rotation: current_theme=ev, picked newest EV car not in posted/threads_posted/skipped = JB-11909 (site id 706, 2021 BYD Dolphin 401km Edition, 30,000 km, EV). Cars id 713-716 are local-only (not deployed); id 708=JB-11929 skipped, id 707=JB-11919 already posted. Verified detail page + all 4 webp images. Clash core had vanished at start, restarted via start_clash_core.py. Browser MCP tools unavailable this session, used bsk CLI (cooperation protocol) on logged-in Chrome. Clipboard backed up (45 chars Chinese) and restored via PowerShell Set-Clipboard. current_theme rotated ev->petrol-suv."
+    "attempted": "2026-12-01 18:52 CST",
+    "car": "JB-12022 Geely Monjaro 2026 Oriental Edition 2.0TD, 7,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/DgZz5zxG7fy, verified on profile showing seconds/min ago, 4 photos + full caption.",
+    "note": "last_run.attempted was 2026-11-30 21:24 CST (not today), so per rule used theme-rotation: current_theme=petrol-suv, picked newest Petrol SUV not in posted/threads_posted/skipped = JB-12022 (site id 720, 2026 Geely Monjaro Oriental Edition 2.0TD, 7,000 km, Petrol). Sites 717-720 newly deployed today, all Petrol SUV; id 720 is newest. Verified detail page. Upgraded bsk CLI/daemon 0.5.0->0.6.0 to fix Chrome extension protocol mismatch. Clipboard backed up (27 chars) and restored. current_theme rotated petrol-suv->pickup-offroad."
   },
   "posted": [
+    {
+      "stock": "JB-12022",
+      "model": "Geely Monjaro 2026 Oriental Edition 2.0TD",
+      "mileage_km": 7000,
+      "posted_at": "2026-12-01 18:52 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgZz5zxG7fy",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-01 18:52 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 359 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted was 2026-11-30, not today). Site id 720, 2026 Geely Monjaro Oriental Edition 2.0TD, Petrol SUV, 7,000 km. Newly deployed 717-720 (all Petrol SUV) verified via detail pages; picked newest id=720 not in posted/threads_posted/skipped. Upgraded local bsk CLI/daemon 0.5.0->0.6.0 this run to fix Chrome extension protocol mismatch (peer=2.0 vs daemon 1.9). Verified on profile: post shown seconds/min ago, full caption + 4 photos, link /@jinba_usedcars/post/DgZz5zxG7fy. current_theme rotated petrol-suv->pickup-offroad."
+    },
     {
       "stock": "JB-11909",
       "model": "BYD Dolphin 2021 401km Edition",
@@ -294,6 +304,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12022",
+      "model": "Geely Monjaro 2026 Oriental Edition 2.0TD",
+      "mileage_km": 7000,
+      "posted_at": "2026-12-01 18:52 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgZz5zxG7fy",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-01 18:52 CST to Threads @jinba_usedcars. Site id 720, 2026 Geely Monjaro Oriental Edition 2.0TD, Petrol SUV, 7,000 km. 4 JPGs + caption 359 chars, no price numbers. Verified on profile (seconds/min ago) + tab URL. Do NOT re-post."
+    },
+    {
       "stock": "JB-11909",
       "model": "BYD Dolphin 2021 401km Edition",
       "mileage_km": 30000,
@@ -367,7 +387,7 @@
       "theme": null
     }
   ],
-  "current_theme": "petrol-suv",
+  "current_theme": "pickup-offroad",
   "theme_order": [
     "phev-suv",
     "ev",
