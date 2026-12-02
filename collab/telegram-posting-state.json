@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-01 18:52 CST",
-    "car": "JB-12022 Geely Monjaro 2026 Oriental Edition 2.0TD, 7,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/DgZz5zxG7fy, verified on profile showing seconds/min ago, 4 photos + full caption.",
-    "note": "last_run.attempted was 2026-11-30 21:24 CST (not today), so per rule used theme-rotation: current_theme=petrol-suv, picked newest Petrol SUV not in posted/threads_posted/skipped = JB-12022 (site id 720, 2026 Geely Monjaro Oriental Edition 2.0TD, 7,000 km, Petrol). Sites 717-720 newly deployed today, all Petrol SUV; id 720 is newest. Verified detail page. Upgraded bsk CLI/daemon 0.5.0->0.6.0 to fix Chrome extension protocol mismatch. Clipboard backed up (27 chars) and restored. current_theme rotated petrol-suv->pickup-offroad."
+    "attempted": "2026-12-02 18:51 CST",
+    "car": "JB-12043 Tank 300 2021 Edition 2.0T, 56,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/DgcYQZ2m23_, verified on profile + detail page showing seconds/min ago, 4 photos + full caption.",
+    "note": "last_run.attempted was 2026-12-01 18:52 CST (not today), so per rule used theme-rotation: current_theme=pickup-offroad. Today's newly deployed ids 721-724; id 724 JB-12053 Great Wall Poer 2019 20,000 km is an exact spec duplicate of already-posted JB-11898 (11-25), so skipped per existing same-spec exclusion convention. Picked next newest pickup-offroad = JB-12043 (site id 723, 2021 Tank 300 2.0T, 56,000 km, Petrol). Verified detail page + 4 webp RIFF images. Clipboard originally had no text content; no restore needed. current_theme rotated pickup-offroad->sedan."
   },
   "posted": [
+    {
+      "stock": "JB-12043",
+      "model": "Tank 300 2021 Edition 2.0T",
+      "mileage_km": 56000,
+      "posted_at": "2026-12-02 18:51 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgcYQZ2m23_",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-02 18:51 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 347 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted was 2026-12-01, not today). Site id 723, 2021 Tank 300 2.0T Petrol, 56,000 km. Newest id 724 (JB-12053 Great Wall Poer 2019, 20,000 km) excluded as exact spec duplicate of JB-11898 already posted 2026-11-25. Verified on profile + post detail: shown seconds/min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgcYQZ2m23_. current_theme rotated pickup-offroad->sedan."
+    },
     {
       "stock": "JB-12022",
       "model": "Geely Monjaro 2026 Oriental Edition 2.0TD",
@@ -304,6 +314,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12043",
+      "model": "Tank 300 2021 Edition 2.0T",
+      "mileage_km": 56000,
+      "posted_at": "2026-12-02 18:51 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgcYQZ2m23_",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-02 18:51 CST to Threads @jinba_usedcars. Site id 723, 2021 Tank 300 2.0T Petrol, 56,000 km. 4 JPGs + caption 347 chars, no price numbers. Verified on profile + post detail (seconds/min ago) and tab URL. Do NOT re-post."
+    },
+    {
       "stock": "JB-12022",
       "model": "Geely Monjaro 2026 Oriental Edition 2.0TD",
       "mileage_km": 7000,
@@ -387,7 +407,7 @@
       "theme": null
     }
   ],
-  "current_theme": "pickup-offroad",
+  "current_theme": "sedan",
   "theme_order": [
     "phev-suv",
     "ev",
@@ -396,6 +416,11 @@
     "sedan"
   ],
   "skipped": [
+    {
+      "stock": "JB-12053",
+      "reason": "Site id 724, Great Wall Poer 2019 2.0T 4WD, 20,000 km — exact spec duplicate of JB-11898 already posted to Threads 2026-11-25. Excluded from pickup-offroad selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-02 18:51 CST"
+    },
     {
       "stock": "JB-11549",
       "reason": "User decision 2026-11-21 17:19: third identical AITO M7 2026, 4,700 km in 5 days",
