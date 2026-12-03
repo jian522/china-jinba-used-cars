@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-02 18:51 CST",
-    "car": "JB-12043 Tank 300 2021 Edition 2.0T, 56,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/DgcYQZ2m23_, verified on profile + detail page showing seconds/min ago, 4 photos + full caption.",
-    "note": "last_run.attempted was 2026-12-01 18:52 CST (not today), so per rule used theme-rotation: current_theme=pickup-offroad. Today's newly deployed ids 721-724; id 724 JB-12053 Great Wall Poer 2019 20,000 km is an exact spec duplicate of already-posted JB-11898 (11-25), so skipped per existing same-spec exclusion convention. Picked next newest pickup-offroad = JB-12043 (site id 723, 2021 Tank 300 2.0T, 56,000 km, Petrol). Verified detail page + 4 webp RIFF images. Clipboard originally had no text content; no restore needed. current_theme rotated pickup-offroad->sedan."
+    "attempted": "2026-12-03 18:44 CST",
+    "car": "JB-11651 BYD Qin PLUS 2024 Edition DM-i 55KM, 23,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/Dge8SmcG-zN, verified on profile + after refresh showing 1 min ago, 4 photos + full caption.",
+    "note": "last_run.attempted was 2026-12-02 18:51 CST (not today), so per rule used theme-rotation: current_theme=sedan. Newest site sedans id 732/728 (JB-12115/12084 BYD Han 2022 EV 610KM 4WD Premium, 40,000 km) are exact spec duplicates of already-posted JB-11774; id 709 (JB-11930 Qin PLUS 39,000 km) already posted; id 693/689 (JB-11806/11775 Qin PLUS 39,000 km) same spec as JB-11930 -> all excluded and recorded in skipped. Picked newest non-duplicate sedan = JB-11651 (site id 673, 2024 BYD Qin PLUS DM-i 55KM PHEV, 23,000 km; 23,000 differs from posted 39,000 km). Verified detail page + 4 webp RIFF images + primary front-45 view. Clipboard originally had no text content; restored empty. current_theme rotated sedan->phev-suv."
   },
   "posted": [
+    {
+      "stock": "JB-11651",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 23000,
+      "posted_at": "2026-12-03 18:44 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dge8SmcG-zN",
+      "theme": "sedan",
+      "note": "Posted 2026-12-03 18:44 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 340 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted was 2026-12-02, not today). Site id 673, 2024 BYD Qin PLUS DM-i 55KM PHEV sedan, 23,000 km. Newest site sedans id 732/728 (JB-12115/12084) are exact spec duplicates of already-posted JB-11774 (BYD Han 2022 EV 610KM 4WD Premium, 40,000 km); id 709 (JB-11930 Qin PLUS 39,000 km) already posted; id 693/689 (JB-11806/11775 Qin PLUS 39,000 km) same spec as JB-11930 -> all excluded. Picked newest non-duplicate sedan = JB-11651 (23,000 km differs from posted 39,000 km). Verified detail page + 4 webp RIFF images before posting; primary photo is front 45-degree view. Not in posted/threads_posted/skipped. Verified on profile after post + refresh: shown 1 min ago, full caption + 4 photos, link /@jinba_usedcars/post/Dge8SmcG-zN. current_theme rotated sedan->phev-suv."
+    },
     {
       "stock": "JB-12043",
       "model": "Tank 300 2021 Edition 2.0T",
@@ -314,6 +324,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-11651",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 23000,
+      "posted_at": "2026-12-03 18:44 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dge8SmcG-zN",
+      "theme": "sedan",
+      "note": "Posted 2026-12-03 18:44 CST to Threads @jinba_usedcars. Site id 673, 2024 BYD Qin PLUS DM-i 55KM PHEV sedan, 23,000 km. 4 JPGs + caption 340 chars, no price numbers. Verified on profile + after refresh (1 min ago) and tab URL. Do NOT re-post."
+    },
+    {
       "stock": "JB-12043",
       "model": "Tank 300 2021 Edition 2.0T",
       "mileage_km": 56000,
@@ -407,7 +427,7 @@
       "theme": null
     }
   ],
-  "current_theme": "sedan",
+  "current_theme": "phev-suv",
   "theme_order": [
     "phev-suv",
     "ev",
@@ -416,6 +436,26 @@
     "sedan"
   ],
   "skipped": [
+    {
+      "stock": "JB-12115",
+      "reason": "Site id 732, BYD Han 2022 EV Edition 610KM 4WD Premium, 40,000 km - exact spec duplicate of JB-11774 already posted to Threads 2026-11-22. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-03 18:44 CST"
+    },
+    {
+      "stock": "JB-12084",
+      "reason": "Site id 728, BYD Han 2022 EV Edition 610KM 4WD Premium, 40,000 km - exact spec duplicate of JB-11774 already posted to Threads 2026-11-22. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-03 18:44 CST"
+    },
+    {
+      "stock": "JB-11806",
+      "reason": "Site id 693, BYD Qin PLUS 2024 DM-i 55KM, 39,000 km - exact spec duplicate of JB-11930 already posted to Threads 2026-11-26. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-03 18:44 CST"
+    },
+    {
+      "stock": "JB-11775",
+      "reason": "Site id 689, BYD Qin PLUS 2024 DM-i 55KM, 39,000 km - exact spec duplicate of JB-11930 already posted to Threads 2026-11-26. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-03 18:44 CST"
+    },
     {
       "stock": "JB-12053",
       "reason": "Site id 724, Great Wall Poer 2019 2.0T 4WD, 20,000 km — exact spec duplicate of JB-11898 already posted to Threads 2026-11-25. Excluded from pickup-offroad selection to avoid duplicate listing.",
