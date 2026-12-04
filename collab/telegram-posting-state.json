@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-03 18:44 CST",
-    "car": "JB-11651 BYD Qin PLUS 2024 Edition DM-i 55KM, 23,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/Dge8SmcG-zN, verified on profile + after refresh showing 1 min ago, 4 photos + full caption.",
-    "note": "last_run.attempted was 2026-12-02 18:51 CST (not today), so per rule used theme-rotation: current_theme=sedan. Newest site sedans id 732/728 (JB-12115/12084 BYD Han 2022 EV 610KM 4WD Premium, 40,000 km) are exact spec duplicates of already-posted JB-11774; id 709 (JB-11930 Qin PLUS 39,000 km) already posted; id 693/689 (JB-11806/11775 Qin PLUS 39,000 km) same spec as JB-11930 -> all excluded and recorded in skipped. Picked newest non-duplicate sedan = JB-11651 (site id 673, 2024 BYD Qin PLUS DM-i 55KM PHEV, 23,000 km; 23,000 differs from posted 39,000 km). Verified detail page + 4 webp RIFF images + primary front-45 view. Clipboard originally had no text content; restored empty. current_theme rotated sedan->phev-suv."
+    "attempted": "2026-12-04 18:45 CST",
+    "car": "JB-12146 AITO M7 2024 1.5T RWD Plus Edition 6-seat, 60,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/DghhvMmG44w, verified on profile + post detail showing 1 min ago, 4 photos + full caption.",
+    "note": "last_run.attempted was 2026-12-03 18:44 CST (not today), so per rule used theme-rotation: current_theme=phev-suv. Today's new PHEV SUVs id 734 (JB-12126 Li Auto L6 Pro 6,000 km) and id 735 (JB-12136 Li Auto L7 Max 43,000 km) are exact spec duplicates of already-posted JB-11661 / JB-11671 -> excluded and recorded in skipped. Picked newest non-duplicate PHEV SUV = JB-12146 (site id 736, 2024 AITO M7 1.5T RWD Plus Edition 6-seat, 60,000 km; different spec from posted AITO M7 2026 4WD 5-seat 4,700 km). Verified detail page + 4 webp RIFF images + primary front view. Clipboard original 101-char Chinese text backed up and restored. current_theme rotated phev-suv->ev."
   },
   "posted": [
+    {
+      "stock": "JB-12146",
+      "model": "AITO M7 2024 1.5T RWD Plus Edition 6-seat",
+      "mileage_km": 60000,
+      "posted_at": "2026-12-04 18:45 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DghhvMmG44w",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-04 18:45 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 341 chars, no price numbers, FOB Price on Request. Theme phev-suv per rotation (last_run.attempted was 2026-12-03, not today). Site id 736, 2024 AITO M7 1.5T RWD Plus Edition 6-seat PHEV SUV, 60,000 km. Same-day PHEV SUV siblings id 734 (JB-12126 Li Auto L6 Pro 6,000 km) and id 735 (JB-12136 Li Auto L7 Max 43,000 km) are exact spec duplicates of already-posted JB-11661 / JB-11671 -> excluded and recorded in skipped. AITO M7 here is a different spec (2024 1.5T RWD Plus 6-seat, 60,000 km) from posted AITO M7 2026 Range-Extended Max 4WD 5-seat 4,700 km. Verified detail page + 4 webp RIFF images + primary front view before posting; primary/photo-02 are two similar front views, photo-03 rear 45, photo-04 interior. Not in posted/threads_posted/skipped. Verified on profile + post detail: shown 1 min ago, full caption + 4 photos, link /@jinba_usedcars/post/DghhvMmG44w. current_theme rotated phev-suv->ev."
+    },
     {
       "stock": "JB-11651",
       "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
@@ -324,6 +334,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12146",
+      "model": "AITO M7 2024 1.5T RWD Plus Edition 6-seat",
+      "mileage_km": 60000,
+      "posted_at": "2026-12-04 18:45 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DghhvMmG44w",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-04 18:45 CST to Threads @jinba_usedcars. Site id 736, 2024 AITO M7 1.5T RWD Plus Edition 6-seat PHEV SUV, 60,000 km. 4 JPGs + caption 341 chars, no price numbers. Verified on profile + post detail (1 min ago) and tab URL. Do NOT re-post."
+    },
+    {
       "stock": "JB-11651",
       "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
       "mileage_km": 23000,
@@ -427,7 +447,7 @@
       "theme": null
     }
   ],
-  "current_theme": "phev-suv",
+  "current_theme": "ev",
   "theme_order": [
     "phev-suv",
     "ev",
@@ -436,6 +456,16 @@
     "sedan"
   ],
   "skipped": [
+    {
+      "stock": "JB-12126",
+      "reason": "Site id 734, Li Auto L6 2024 Pro, 6,000 km - exact spec duplicate of JB-11661 already posted to Threads. Excluded from phev-suv selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-04 18:45 CST"
+    },
+    {
+      "stock": "JB-12136",
+      "reason": "Site id 735, Li Auto L7 2025 Max Smart Upgrade, 43,000 km - exact spec duplicate of JB-11671 already posted and JB-11539 already skipped. Excluded from phev-suv selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-04 18:45 CST"
+    },
     {
       "stock": "JB-12115",
       "reason": "Site id 732, BYD Han 2022 EV Edition 610KM 4WD Premium, 40,000 km - exact spec duplicate of JB-11774 already posted to Threads 2026-11-22. Excluded from sedan selection to avoid duplicate listing.",
