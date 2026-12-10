@@ -18,6 +18,7 @@
     safe(setupProgressiveGrid);
     safe(setupGallery);
     safe(setupReveal);
+    safe(setupStockLookup);   // P1 库存编号直达 + 复制分享链接
   });
 
   /* 1. 移动端导航抽屉 */
@@ -215,6 +216,74 @@
       main.removeAttribute('srcset');
       document.querySelectorAll('.thumb').forEach(function (t) { t.classList.remove('active'); });
       if (btn) btn.classList.add('active');
+    };
+  }
+
+  /* 5. P1 库存编号直达（2026-12-09）
+     场景：客户在 Telegram 报出 JB-11940，销售在官网搜索框输入编号即可精确定位。
+     - 搜索框输入完整编号（JB-11940 / 11940 / jb11940）→ 唯一命中时跳详情页；
+       若未唯一命中，退回常规筛选（data-search 已含 stock_id，仍可过滤显示）。
+     - 详情页「复制分享链接」按钮 → 复制 /s/<编号>/ 短链，可发给客户。 */
+  function setupStockLookup() {
+    // 注意：#q 的 input 事件在 setupFilter / setupProgressiveGrid 里已各绑一个，
+    // 这里后注册，不改变它们的显示逻辑；只在「完整编号且唯一命中」时才跳转。
+    var q = document.getElementById('q');
+    var grid = document.querySelector('.grid');
+    if (q && grid) {
+      q.addEventListener('input', function () {
+        var raw = (q.value || '').trim();
+        if (!/^JB\s*-?\s*\d{3,6}$/i.test(raw) && !/^\d{3,6}$/.test(raw)) return;
+        var code = raw.replace(/[^0-9]/g, '');
+        var hit = null, n = 0;
+        grid.querySelectorAll('[data-car]').forEach(function (c) {
+          var s = (c.getAttribute('data-stock') || '').replace(/[^0-9]/g, '');
+          if (s === code) { hit = c; n++; }
+        });
+        if (n === 1 && hit && hit.getAttribute('href')) {
+          window.location.href = hit.getAttribute('href');
+        }
+      });
+    }
+    // 首页 hero 编号查询框：输 JB-11940 / 11940 → 跳编号短链（301 到详情）
+    window.stockLookupSubmit = function (e) {
+      if (e && e.preventDefault) e.preventDefault();
+      var input = document.getElementById('stockLookupInput');
+      var raw = (input ? input.value : '').trim();
+      var m = raw.match(/^JB\s*-?\s*(\d{3,6})$/i) || raw.match(/^(\d{3,6})$/);
+      if (!m) {
+        if (input) { input.focus(); input.classList.add('invalid');
+          setTimeout(function () { input.classList.remove('invalid'); }, 900); }
+        return false;
+      }
+      window.location.href = '/s/JB-' + m[1] + '/';
+      return false;
+    };
+    window.copyShareLink = function (btn) {
+      if (!btn) return;
+      var url = btn.getAttribute('data-share') || '';
+      if (!url) return;
+      if (url.indexOf('//') === 0) url = location.protocol + url;
+      else if (url.charAt(0) === '/') url = location.origin + url;
+      var okTxt = (function () {
+        var l = (document.documentElement.getAttribute('lang') || 'en').toLowerCase();
+        if (l.indexOf('zh') === 0) return '已复制';
+        if (l.indexOf('ru') === 0) return 'Скопировано';
+        if (l.indexOf('ar') === 0) return 'تم النسخ';
+        return 'Copied!';
+      })();
+      var old = btn.textContent;
+      function done() { btn.textContent = okTxt; setTimeout(function () { btn.textContent = old; }, 1800); }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (e) { window.prompt('Copy link:', url); }
+        document.body.removeChild(ta);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      } else fallback();
     };
   }
 
