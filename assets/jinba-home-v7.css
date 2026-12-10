@@ -188,6 +188,27 @@ body:has(.jv7) { background: #F9F9F9; margin: 0; }
 }
 .jv7-hero-sub { font-size: 16.5px; color: var(--jv-gray); margin: 16px 0 0; max-width: 54ch; }
 .jv7-hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+/* P1 库存编号直达查询框（hero 内，紧凑单行） */
+.jv7-stocklookup { display: flex; gap: 8px; margin-top: 18px; max-width: 460px; }
+.jv7-stocklookup input {
+  flex: 1 1 auto; min-width: 0; height: 46px; padding: 0 14px;
+  border: 1.5px solid var(--jv-line, #dde3ea); border-radius: 10px;
+  background: #fff; color: var(--jv-ink, #0b2239); font-size: 15px;
+  font-family: var(--jv-font-body, inherit); outline: none;
+}
+.jv7-stocklookup input:focus { border-color: var(--jv-orange, #f4622b); box-shadow: 0 0 0 3px rgba(244,98,43,.14); }
+.jv7-stocklookup input.invalid { border-color: #d92d20; box-shadow: 0 0 0 3px rgba(217,45,32,.12); }
+.jv7-stocklookup input::placeholder { color: #8a97a5; }
+.jv7-stocklookup button {
+  flex: 0 0 auto; height: 46px; padding: 0 18px; border: 0; border-radius: 10px;
+  background: var(--jv-ink, #0b2239); color: #fff; font-size: 14.5px; font-weight: 700;
+  cursor: pointer; white-space: nowrap;
+}
+.jv7-stocklookup button:hover { background: var(--jv-orange, #f4622b); }
+@media (max-width: 640px) {
+  .jv7-stocklookup { max-width: none; margin-top: 16px; }
+  .jv7-stocklookup button { padding: 0 14px; font-size: 13.5px; }
+}
 .jv7-hero-media {
   display: flex; flex-direction: column; gap: 18px; justify-content: center;
   min-width: 0;

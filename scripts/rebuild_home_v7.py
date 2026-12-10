@@ -541,6 +541,15 @@ for _lang in LANGS:
         'ru': 'Подержанные автомобили из Китая для вашего рынка',
         'ar': 'سيارات مستعملة من الصين حسب احتياجات سوقك',
     }[_lang]
+# P1 库存编号直达：首页 hero 编号查询框（客户报 JB-xxxxx 即可一键定位）
+L['en']['stock_lookup'] = 'Enter stock number (e.g. JB-11940)'
+L['zh']['stock_lookup'] = '输入库存编号查车（如 JB-11940）'
+L['ru']['stock_lookup'] = 'Введите номер машины (напр. JB-11940)'
+L['ar']['stock_lookup'] = 'أدخل رقم المخزون (مثال JB-11940)'
+L['en']['stock_lookup_btn'] = 'Find car'
+L['zh']['stock_lookup_btn'] = '查车'
+L['ru']['stock_lookup_btn'] = 'Найти'
+L['ar']['stock_lookup_btn'] = 'ابحث'
 
 SVG_TRUCK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z" fill="#fff"/><circle cx="7" cy="17" r="2" fill="#fff"/><circle cx="17.5" cy="17" r="2" fill="#fff"/></svg>'
 SVG_BURGER = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
@@ -743,8 +752,9 @@ def build(lang):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+Arabic:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="/assets/jinba-home-v7.css?v=20261118m">
+<link rel="stylesheet" href="/assets/jinba-home-v7.css?v=20261209">
 <link rel="stylesheet" href="/assets/telegram.css?v=20261118">
+<script defer src="/assets/app.js?v=20261209"></script>
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://wa.me">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
@@ -792,6 +802,10 @@ def build(lang):
         <a class="jv7-btn jv7-btn--ghost" href="#process">{esc(d["cta_how"])}</a>
         {catalog_link(lang, "home_hero", "jv7-btn jv7-btn--ghost")}
       </div>
+      <form class="jv7-stocklookup" id="stockLookupForm" onsubmit="return stockLookupSubmit(event)">
+        <input id="stockLookupInput" type="text" inputmode="text" autocomplete="off" spellcheck="false" aria-label="{esc(d.get('stock_lookup',''))}" placeholder="{esc(d.get('stock_lookup',''))}">
+        <button type="submit">{esc(d.get('stock_lookup_btn','Find'))} →</button>
+      </form>
     </div>
     <div class="jv7-hero-media">
       <img class="jv7-hero-img" src="{hero_img}" alt="{hero_alt}" width="1536" height="1024" fetchpriority="high">
