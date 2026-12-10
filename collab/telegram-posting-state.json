@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-04 18:45 CST",
-    "car": "JB-12146 AITO M7 2024 1.5T RWD Plus Edition 6-seat, 60,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars (4 photos + English caption, no price numbers). Post link https://www.threads.com/@jinba_usedcars/post/DghhvMmG44w, verified on profile + post detail showing 1 min ago, 4 photos + full caption.",
-    "note": "last_run.attempted was 2026-12-03 18:44 CST (not today), so per rule used theme-rotation: current_theme=phev-suv. Today's new PHEV SUVs id 734 (JB-12126 Li Auto L6 Pro 6,000 km) and id 735 (JB-12136 Li Auto L7 Max 43,000 km) are exact spec duplicates of already-posted JB-11661 / JB-11671 -> excluded and recorded in skipped. Picked newest non-duplicate PHEV SUV = JB-12146 (site id 736, 2024 AITO M7 1.5T RWD Plus Edition 6-seat, 60,000 km; different spec from posted AITO M7 2026 4WD 5-seat 4,700 km). Verified detail page + 4 webp RIFF images + primary front view. Clipboard original 101-char Chinese text backed up and restored. current_theme rotated phev-suv->ev."
+    "attempted": "2026-12-10 18:36 CST",
+    "car": "JB-11640 BYD Seagull 2025 305km Vitality, 31,500 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/Dgw86nVmMBD (script reported stale DghhvMmG44w due to profile-fetch timing; corrected by read-only profile check showing the new Seagull post 1 min ago).",
+    "note": "last_run.attempted was 2026-12-04 18:45 CST (not today) -> theme-rotation: current_theme=ev. Newest site EVs id 731/730/729 (JB-12105 Seagull 51,000km / JB-12095 Dolphin 30,000km / JB-12085 Yuan PLUS 74,000km) are exact spec duplicates of already-posted JB-11919/11909/11744 -> excluded and recorded in skipped. Picked newest non-duplicate EV = JB-11640 (site id 671, 2025 BYD Seagull 305km Vitality, 31,500 km; differs from posted Seagull 51,000km/20,000km). Verified detail page + 4 webp 200 + JPG 720x540 + caption 343 chars no price. ego channel (Profile 5) logged in. current_theme rotated ev->petrol-suv."
   },
   "posted": [
+    {
+      "stock": "JB-11640",
+      "model": "BYD Seagull 2025 305km Vitality",
+      "mileage_km": 31500,
+      "posted_at": "2026-12-10 18:36 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dgw86nVmMBD",
+      "theme": "ev",
+      "note": "Posted 2026-12-10 18:36 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 671, 2025 BYD Seagull 305km Vitality PHEV? NO - EV, 31,500 km. 4 JPGs (primary+photo-02/03/04, 720x540) + caption 343 chars (342 after strip), no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted was 2026-12-04, not today). 3 sibling EVs id 731/730/729 exact spec duplicates of posted cars -> skipped. ego dry-run passed (4 attachments/342 chars) before send. Script returned stale link DghhvMmG44w (12-04 AITO M7) due to profile-fetch timing; read-only profile check confirmed actual new post Dgw86nVmMBD showing 1 min ago with full Seagull caption. current_theme rotated ev->petrol-suv."
+    },
     {
       "stock": "JB-12146",
       "model": "AITO M7 2024 1.5T RWD Plus Edition 6-seat",
@@ -334,6 +344,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-11640",
+      "model": "BYD Seagull 2025 305km Vitality",
+      "mileage_km": 31500,
+      "posted_at": "2026-12-10 18:36 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dgw86nVmMBD",
+      "theme": "ev",
+      "note": "Posted 2026-12-10 18:36 CST to Threads @jinba_usedcars via ego. Site id 671, 2025 BYD Seagull 305km Vitality, 31,500 km. 4 JPGs + caption 343 chars, no price numbers. Real post Dgw86nVmMBD confirmed on profile (1 min ago) after script returned stale link. Do NOT re-post."
+    },
+    {
       "stock": "JB-12146",
       "model": "AITO M7 2024 1.5T RWD Plus Edition 6-seat",
       "mileage_km": 60000,
@@ -447,7 +467,7 @@
       "theme": null
     }
   ],
-  "current_theme": "ev",
+  "current_theme": "petrol-suv",
   "theme_order": [
     "phev-suv",
     "ev",
@@ -456,6 +476,21 @@
     "sedan"
   ],
   "skipped": [
+    {
+      "stock": "JB-12105",
+      "reason": "Site id 731, BYD Seagull 2025 305km Vitality, 51,000 km - exact spec duplicate of JB-11919 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-10 18:36 CST"
+    },
+    {
+      "stock": "JB-12095",
+      "reason": "Site id 730, BYD Dolphin 2021 401km Edition, 30,000 km - exact spec duplicate of JB-11909 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-10 18:36 CST"
+    },
+    {
+      "stock": "JB-12085",
+      "reason": "Site id 729, BYD Yuan PLUS 2022 430KM Premium, 74,000 km - exact spec duplicate of JB-11744 already posted. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-10 18:36 CST"
+    },
     {
       "stock": "JB-12126",
       "reason": "Site id 734, Li Auto L6 2024 Pro, 6,000 km - exact spec duplicate of JB-11661 already posted to Threads. Excluded from phev-suv selection to avoid duplicate listing.",
