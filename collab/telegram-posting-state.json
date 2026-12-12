@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-12 10:12 CST",
-    "car": "JB-12188 Haval Dargo PLUS 2023 2.0T 4WD Trend Plus, 21,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/Dg1M0w_kSGY (script returned stale Dgw86nVmMBD = 12-10 Seagull post due to profile-fetch timing; corrected by read-only profile check showing the new Haval Dargo PLUS post 1 min ago).",
-    "note": "last_run.attempted was 2026-12-10 18:36 CST (not today) -> theme-rotation: current_theme=petrol-suv. Site ids 745-748 not deployed (404); newest deployed petrol-suv = JB-12188 (site id 744, 2023 Haval Dargo PLUS 2.0T 4WD Trend Plus, 21,000 km; differs in spec/mileage from already-posted petrol-suvs Tank 300 / Geely Monjaro / Haval Dargo PLUS Hi4 / Haval H6). Verified detail page + 4 webp RIFF + JPG 720x540 + caption 367 chars no price. ego channel (Profile 5) logged in. current_theme rotated petrol-suv->pickup-offroad."
+    "attempted": "2026-12-12 18:36 CST",
+    "car": "JB-12208 Great Wall Poer 2023 2.0T Passenger Automatic Petrol 4WD GW4C20B, 28,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/Dg2GfoKGHaV (script returned stale Dg1M0w_kSGY = 12-12 10:12 Haval Dargo PLUS post due to profile-fetch timing; corrected by read-only profile check showing the new Great Wall Poer post 1 min ago).",
+    "note": "last_run.attempted was 2026-12-12 10:12 CST (today) BUT last_run.car JB-12188 was already posted to Threads at 10:12 today (recorded in posted[0]/threads_posted[0], marked Do NOT re-post) - the 'same-day -> post last_run.car' branch precondition (Koda 18:00 Telegram same car, not yet on Threads) does NOT hold, so per absolute no-duplicate rule fell back to theme-rotation: current_theme=pickup-offroad. Site id 743 JB-12208 (2023 Great Wall Poer 2.0T Passenger Auto Petrol 4WD GW4C20B, 28,000 km) is newest deployed pickup-offroad car not in posted/threads_posted/skipped; differs in year/mileage/spec from posted JB-12043 Tank 300 56,000km / JB-11898 Poer 2019 20,000km. Detail page 200 + 4 webp RIFF headers + primary=red Poer front face verified. ego dry-run passed (4 attachments/341 chars) before send. current_theme rotated pickup-offroad->sedan."
   },
   "posted": [
+    {
+      "stock": "JB-12208",
+      "model": "Great Wall Poer 2023 2.0T Passenger Automatic Petrol 4WD GW4C20B",
+      "mileage_km": 28000,
+      "posted_at": "2026-12-12 18:36 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dg2GfoKGHaV",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-12 18:36 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 743, 2023 Great Wall Poer 2.0T Passenger Auto Petrol 4WD GW4C20B pickup, 28,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 342 chars (341 after strip), no price numbers, FOB Price on Request. Theme pickup-offroad per theme-rotation (same-day last_run.car JB-12188 already posted at 10:12 -> do not duplicate). Not in posted/threads_posted/skipped. ego dry-run passed (4 attachments/341 chars) before send. Script returned stale link Dg1M0w_kSGY (12-12 10:12 Haval Dargo PLUS) due to profile-fetch timing; read-only profile check confirmed actual new post Dg2GfoKGHaV showing 1 min ago with full Great Wall Poer caption. current_theme rotated pickup-offroad->sedan."
+    },
     {
       "stock": "JB-12188",
       "model": "Haval Dargo PLUS 2023 2.0T 4WD Trend Plus",
@@ -354,6 +364,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12208",
+      "model": "Great Wall Poer 2023 2.0T Passenger Automatic Petrol 4WD GW4C20B",
+      "mileage_km": 28000,
+      "posted_at": "2026-12-12 18:36 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dg2GfoKGHaV",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-12 18:36 CST to Threads @jinba_usedcars via ego. Site id 743, 2023 Great Wall Poer 2.0T 4WD pickup, 28,000 km. 4 JPGs + caption 341 chars, no price numbers. Real post Dg2GfoKGHaV confirmed on profile (1 min ago) after script returned stale link Dg1M0w_kSGY (old Haval Dargo PLUS post). Do NOT re-post."
+    },
+    {
       "stock": "JB-12188",
       "model": "Haval Dargo PLUS 2023 2.0T 4WD Trend Plus",
       "mileage_km": 21000,
@@ -487,7 +507,7 @@
       "theme": null
     }
   ],
-  "current_theme": "pickup-offroad",
+  "current_theme": "sedan",
   "theme_order": [
     "phev-suv",
     "ev",
