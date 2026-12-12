@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-10 18:36 CST",
-    "car": "JB-11640 BYD Seagull 2025 305km Vitality, 31,500 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/Dgw86nVmMBD (script reported stale DghhvMmG44w due to profile-fetch timing; corrected by read-only profile check showing the new Seagull post 1 min ago).",
-    "note": "last_run.attempted was 2026-12-04 18:45 CST (not today) -> theme-rotation: current_theme=ev. Newest site EVs id 731/730/729 (JB-12105 Seagull 51,000km / JB-12095 Dolphin 30,000km / JB-12085 Yuan PLUS 74,000km) are exact spec duplicates of already-posted JB-11919/11909/11744 -> excluded and recorded in skipped. Picked newest non-duplicate EV = JB-11640 (site id 671, 2025 BYD Seagull 305km Vitality, 31,500 km; differs from posted Seagull 51,000km/20,000km). Verified detail page + 4 webp 200 + JPG 720x540 + caption 343 chars no price. ego channel (Profile 5) logged in. current_theme rotated ev->petrol-suv."
+    "attempted": "2026-12-12 10:12 CST",
+    "car": "JB-12188 Haval Dargo PLUS 2023 2.0T 4WD Trend Plus, 21,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/Dg1M0w_kSGY (script returned stale Dgw86nVmMBD = 12-10 Seagull post due to profile-fetch timing; corrected by read-only profile check showing the new Haval Dargo PLUS post 1 min ago).",
+    "note": "last_run.attempted was 2026-12-10 18:36 CST (not today) -> theme-rotation: current_theme=petrol-suv. Site ids 745-748 not deployed (404); newest deployed petrol-suv = JB-12188 (site id 744, 2023 Haval Dargo PLUS 2.0T 4WD Trend Plus, 21,000 km; differs in spec/mileage from already-posted petrol-suvs Tank 300 / Geely Monjaro / Haval Dargo PLUS Hi4 / Haval H6). Verified detail page + 4 webp RIFF + JPG 720x540 + caption 367 chars no price. ego channel (Profile 5) logged in. current_theme rotated petrol-suv->pickup-offroad."
   },
   "posted": [
+    {
+      "stock": "JB-12188",
+      "model": "Haval Dargo PLUS 2023 2.0T 4WD Trend Plus",
+      "mileage_km": 21000,
+      "posted_at": "2026-12-12 10:12 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dg1M0w_kSGY",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-12 10:12 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 744, 2023 Haval Dargo PLUS 2.0T 4WD Trend Plus Petrol SUV, 21,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 367 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted 2026-12-10, not today). Not in posted/threads_posted/skipped. ego dry-run passed (4 attachments/367 chars) before send. Script returned stale link Dgw86nVmMBD (12-10 BYD Seagull) due to profile-fetch timing; read-only profile check confirmed actual new post Dg1M0w_kSGY showing 1 min ago with full Haval Dargo PLUS caption. current_theme rotated petrol-suv->pickup-offroad."
+    },
     {
       "stock": "JB-11640",
       "model": "BYD Seagull 2025 305km Vitality",
@@ -344,6 +354,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12188",
+      "model": "Haval Dargo PLUS 2023 2.0T 4WD Trend Plus",
+      "mileage_km": 21000,
+      "posted_at": "2026-12-12 10:12 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dg1M0w_kSGY",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-12 10:12 CST to Threads @jinba_usedcars via ego. Site id 744, 2023 Haval Dargo PLUS 2.0T 4WD Trend Plus Petrol SUV, 21,000 km. 4 JPGs + caption 367 chars, no price numbers. Real post Dg1M0w_kSGY confirmed on profile (1 min ago) after script returned stale link Dgw86nVmMBD (old Seagull post). Do NOT re-post."
+    },
+    {
       "stock": "JB-11640",
       "model": "BYD Seagull 2025 305km Vitality",
       "mileage_km": 31500,
@@ -467,7 +487,7 @@
       "theme": null
     }
   ],
-  "current_theme": "petrol-suv",
+  "current_theme": "pickup-offroad",
   "theme_order": [
     "phev-suv",
     "ev",
