@@ -202,31 +202,31 @@ def main() -> int:
                                else f"[预演]封面换图 → {best_rel}")
                         entry["actions"].append(act)
                         if args.commit:
-                            # 互换 photos 列表位置 + 互换文件名（保持 primary 命名）
-                            photos[0], photos[best_i - 1] = best_rel, photos[0]
-                            new_cover = ROOT / photos[0].lstrip("/")
-                            old_cover = ROOT / photos[best_i - 1].lstrip("/")
-                            tmp = old_cover.with_suffix(".swap.webp")
-                            old_cover.rename(tmp)
-                            new_cover.rename(old_cover)
-                            tmp.rename(new_cover)
-                            for base in (new_cover, old_cover):
-                                th = base.with_name(
-                                    base.name.replace(".webp", ".th.webp"))
-                                if th.exists():
-                                    th2 = base.with_suffix(".swap.th.webp")
+                            # 2026-12-13 根治：原实现同时交换 photos 列表条目 + 交换文件名，
+                            # 结果 photos[0] 不再指向 primary.webp、文件名语义与内容错位，
+                            # 连带 photo_check（is_cover=(i==0)）拿错文件判封面、
+                            # cover_auto --picks 也把选中图写进错文件（758/759 实证）。
+                            # 现改为：只交换两个文件的**内容**，photos 列表恒定，
+                            # photos[0] 永远 = primary.webp（封面锚点不变）。
+                            cover_file = ROOT / photos[0].lstrip("/")
+                            new_file = ROOT / best_rel.lstrip("/")
+                            if new_file.is_file() and new_file != cover_file:
 
-                                    def _sw(a_: Path, b_: Path) -> None:
-                                        if a_.exists():
-                                            a_.rename(b_)
-                                    _sw(th, th2)
-                            # 缩略图同步互换
-                            for base in (new_cover, old_cover):
-                                th = base.with_name(
-                                    base.name.replace(".webp", ".th.webp"))
-                                sw = base.with_suffix(".swap.th.webp")
-                                if sw.exists():
-                                    sw.rename(th)
+                                def _swap_bytes(a_: Path, b_: Path) -> None:
+                                    if not (a_.is_file() and b_.is_file()):
+                                        return
+                                    ta, tb = a_.read_bytes(), b_.read_bytes()
+                                    a_.write_bytes(tb)
+                                    b_.write_bytes(ta)
+
+                                _swap_bytes(cover_file, new_file)
+                                # 缩略图同步交换内容
+                                _swap_bytes(
+                                    cover_file.with_name(
+                                        cover_file.name.replace(".webp", ".th.webp")),
+                                    new_file.with_name(
+                                        new_file.name.replace(".webp", ".th.webp")),
+                                )
 
         if entry["actions"] or entry["manual"]:
             fix_report.append(entry)
