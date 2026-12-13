@@ -104,7 +104,11 @@ def build(date_str: str, expect_min: int, expect_max: int, extra: dict,
     else:
         if ok < expect_min:
             data["reasons"] = ["上架 %d 台，低于目标下限 %d 台" % (ok, expect_min)]
-        data["advice"] = []
+        # 2026-12-13：成功时也保留 extra 提供的 reasons/advice，
+        # 否则模板里"失败原因/处理建议"两行会整段消失，报告缺五要素。
+        if extra.get("reasons"):
+            data["reasons"] = list(extra["reasons"])
+        data["advice"] = list(extra.get("advice") or [])
     if extra.get("summary"):
         data["summary"] = extra["summary"]
     if sha:
