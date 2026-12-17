@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-17 11:11 CST",
-    "car": "JB-12280 BYD Qin PLUS 2024 Edition DM-i 55KM, 26,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhCLkIemLzE (script returned stale Dg2GfoKGHaV = 12-12 Great Wall Poer post due to profile-fetch timing; corrected by two read-only ego checks: profile showed DhCLkIemLzE at '1 min ago', detail page showed full Sedan/Qin PLUS caption).",
-    "note": "last_run.attempted was 2026-12-12 (not today) -> theme-rotation branch, current_theme=sedan. Site id 753 JB-12280 (2024 BYD Qin PLUS Edition DM-i 55KM PHEV Sedan, 26,000 km) is newest deployed sedan not in posted/threads_posted/skipped; mileage 26,000 differs from already-posted Qin PLUS 23,000 (JB-11651) / 39,000 (JB-11930) and skipped siblings. ego --whoami OK @jinba_usedcars. Detail page 200 + 4 webp RIFF headers verified. ego dry-run passed (4 attachments/312 chars) before send. Script-returned url was stale Dg2GfoKGHaV (old Poer post, 4 days); read-only profile + detail checks confirmed actual new post DhCLkIemLzE (1 min ago, full Qin PLUS caption, 4 photos). current_theme rotated sedan->phev-suv."
+    "attempted": "2026-12-17 18:39 CST",
+    "car": "JB-12300 AITO M7 2026 Range-Extended Ultra 4WD Edition 6-seat, 11,600 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhC-2MCmDMX (script returned stale DhCLkIemLzE = 2026-12-17 11:11 BYD Qin PLUS post due to profile-fetch timing; corrected by read-only ego checks: profile showed DhC-2MCmDMX at 1 min ago with full AITO M7 caption, detail page confirmed full caption + no price digits).",
+    "note": "last_run.attempted was 2026-12-17 11:11 CST (today) but last_run.car JB-12280 was already posted by this same automation at 11:11 (posted[0]/threads_posted[0], Do NOT re-post); same-car premise (Koda 18:00 Telegram same car not yet on Threads) invalid -> downgraded to theme-rotation, current_theme=phev-suv. Site id 755 JB-12300 (2026 AITO M7 Range-Extended Ultra 4WD 6-seat 192-line LiDAR PHEV SUV, 11,600 km) is newest deployed phev-suv not in posted/threads_posted/skipped; spec differs from posted AITO M7 Max 4WD 5-seat 4,700 km and RWD Plus 6-seat 60,000 km. ego --whoami OK @jinba_usedcars. Note: ego threads-publish space p1 renderer hung on first two dry-runs; closed p1 + finished space to force clean rebuild, then dry-run passed (4 attachments/358 chars) before send. Script-returned url was stale DhCLkIemLzE (old Qin PLUS post, 7 hours); read-only profile + detail checks confirmed actual new post DhC-2MCmDMX (1 min ago, full AITO M7 caption, no price digits). current_theme rotated phev-suv->ev."
   },
   "posted": [
+    {
+      "stock": "JB-12300",
+      "model": "AITO M7 2026 Range-Extended Ultra 4WD Edition 6-seat 192-line LiDAR",
+      "mileage_km": 11600,
+      "posted_at": "2026-12-17 18:39 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhC-2MCmDMX",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-17 18:39 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 755, 2026 AITO M7 Range-Extended Ultra 4WD Edition 6-seat 192-line LiDAR PHEV SUV, 11,600 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 358 chars, no price numbers, FOB Price on Request. Theme phev-suv per rotation (same-day last_run.car JB-12280 already posted at 11:11 -> do not duplicate). Not in posted/threads_posted/skipped; spec differs from other posted AITO M7 (Max 4WD 5-seat 4,700 km / RWD Plus 6-seat 60,000 km). ego dry-run passed (4 attachments/358 chars) before send after forcing clean space rebuild (p1 renderer hung). Script returned stale link DhCLkIemLzE (11:11 Qin PLUS post); read-only profile (DhC-2MCmDMX at 1 min ago) + detail page (full caption, no price digits) confirmed real post. current_theme rotated phev-suv->ev."
+    },
     {
       "stock": "JB-12280",
       "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
@@ -374,6 +384,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12300",
+      "model": "AITO M7 2026 Range-Extended Ultra 4WD Edition 6-seat 192-line LiDAR",
+      "mileage_km": 11600,
+      "posted_at": "2026-12-17 18:39 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhC-2MCmDMX",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-17 18:39 CST to Threads @jinba_usedcars via ego. Site id 755, 2026 AITO M7 Range-Extended Ultra 4WD 6-seat PHEV SUV, 11,600 km. 4 JPGs + caption 358 chars, no price numbers. Real post DhC-2MCmDMX confirmed via read-only profile (1 min ago) + detail page (full AITO M7 caption, no price digits) after script returned stale DhCLkIemLzE (11:11 Qin PLUS post). Do NOT re-post."
+    },
+    {
       "stock": "JB-12280",
       "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
       "mileage_km": 26000,
@@ -527,7 +547,7 @@
       "theme": null
     }
   ],
-  "current_theme": "phev-suv",
+  "current_theme": "ev",
   "theme_order": [
     "phev-suv",
     "ev",
