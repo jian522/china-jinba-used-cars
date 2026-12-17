@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-12 18:36 CST",
-    "car": "JB-12208 Great Wall Poer 2023 2.0T Passenger Automatic Petrol 4WD GW4C20B, 28,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/Dg2GfoKGHaV (script returned stale Dg1M0w_kSGY = 12-12 10:12 Haval Dargo PLUS post due to profile-fetch timing; corrected by read-only profile check showing the new Great Wall Poer post 1 min ago).",
-    "note": "last_run.attempted was 2026-12-12 10:12 CST (today) BUT last_run.car JB-12188 was already posted to Threads at 10:12 today (recorded in posted[0]/threads_posted[0], marked Do NOT re-post) - the 'same-day -> post last_run.car' branch precondition (Koda 18:00 Telegram same car, not yet on Threads) does NOT hold, so per absolute no-duplicate rule fell back to theme-rotation: current_theme=pickup-offroad. Site id 743 JB-12208 (2023 Great Wall Poer 2.0T Passenger Auto Petrol 4WD GW4C20B, 28,000 km) is newest deployed pickup-offroad car not in posted/threads_posted/skipped; differs in year/mileage/spec from posted JB-12043 Tank 300 56,000km / JB-11898 Poer 2019 20,000km. Detail page 200 + 4 webp RIFF headers + primary=red Poer front face verified. ego dry-run passed (4 attachments/341 chars) before send. current_theme rotated pickup-offroad->sedan."
+    "attempted": "2026-12-17 11:11 CST",
+    "car": "JB-12280 BYD Qin PLUS 2024 Edition DM-i 55KM, 26,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhCLkIemLzE (script returned stale Dg2GfoKGHaV = 12-12 Great Wall Poer post due to profile-fetch timing; corrected by two read-only ego checks: profile showed DhCLkIemLzE at '1 min ago', detail page showed full Sedan/Qin PLUS caption).",
+    "note": "last_run.attempted was 2026-12-12 (not today) -> theme-rotation branch, current_theme=sedan. Site id 753 JB-12280 (2024 BYD Qin PLUS Edition DM-i 55KM PHEV Sedan, 26,000 km) is newest deployed sedan not in posted/threads_posted/skipped; mileage 26,000 differs from already-posted Qin PLUS 23,000 (JB-11651) / 39,000 (JB-11930) and skipped siblings. ego --whoami OK @jinba_usedcars. Detail page 200 + 4 webp RIFF headers verified. ego dry-run passed (4 attachments/312 chars) before send. Script-returned url was stale Dg2GfoKGHaV (old Poer post, 4 days); read-only profile + detail checks confirmed actual new post DhCLkIemLzE (1 min ago, full Qin PLUS caption, 4 photos). current_theme rotated sedan->phev-suv."
   },
   "posted": [
+    {
+      "stock": "JB-12280",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 26000,
+      "posted_at": "2026-12-17 11:11 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhCLkIemLzE",
+      "theme": "sedan",
+      "note": "Posted 2026-12-17 11:11 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 753, 2024 BYD Qin PLUS Edition DM-i 55KM PHEV Sedan, 26,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2) + caption 312 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted 2026-12-12, not today). Not in posted/threads_posted/skipped; mileage differs from other posted Qin PLUS (23,000 / 39,000 km). ego dry-run passed (4 attachments/312 chars) before send. Script returned stale link Dg2GfoKGHaV (12-12 Great Wall Poer post, 4 days ago) due to profile-fetch timing; read-only profile check showed actual new post DhCLkIemLzE at '1 min ago' with full Sedan/Qin PLUS caption and 4 photos. current_theme rotated sedan->phev-suv."
+    },
     {
       "stock": "JB-12208",
       "model": "Great Wall Poer 2023 2.0T Passenger Automatic Petrol 4WD GW4C20B",
@@ -364,6 +374,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12280",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 26000,
+      "posted_at": "2026-12-17 11:11 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhCLkIemLzE",
+      "theme": "sedan",
+      "note": "Posted 2026-12-17 11:11 CST to Threads @jinba_usedcars via ego. Site id 753, 2024 BYD Qin PLUS DM-i 55KM PHEV Sedan, 26,000 km. 4 JPGs + caption 312 chars, no price numbers. Real post DhCLkIemLzE confirmed via read-only profile (1 min ago) + detail page (full Qin PLUS caption, 4 photos) after script returned stale Dg2GfoKGHaV (old Poer post). Do NOT re-post."
+    },
+    {
       "stock": "JB-12208",
       "model": "Great Wall Poer 2023 2.0T Passenger Automatic Petrol 4WD GW4C20B",
       "mileage_km": 28000,
@@ -507,7 +527,7 @@
       "theme": null
     }
   ],
-  "current_theme": "sedan",
+  "current_theme": "phev-suv",
   "theme_order": [
     "phev-suv",
     "ev",
