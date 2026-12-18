@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-17 18:39 CST",
-    "car": "JB-12300 AITO M7 2026 Range-Extended Ultra 4WD Edition 6-seat, 11,600 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhC-2MCmDMX (script returned stale DhCLkIemLzE = 2026-12-17 11:11 BYD Qin PLUS post due to profile-fetch timing; corrected by read-only ego checks: profile showed DhC-2MCmDMX at 1 min ago with full AITO M7 caption, detail page confirmed full caption + no price digits).",
-    "note": "last_run.attempted was 2026-12-17 11:11 CST (today) but last_run.car JB-12280 was already posted by this same automation at 11:11 (posted[0]/threads_posted[0], Do NOT re-post); same-car premise (Koda 18:00 Telegram same car not yet on Threads) invalid -> downgraded to theme-rotation, current_theme=phev-suv. Site id 755 JB-12300 (2026 AITO M7 Range-Extended Ultra 4WD 6-seat 192-line LiDAR PHEV SUV, 11,600 km) is newest deployed phev-suv not in posted/threads_posted/skipped; spec differs from posted AITO M7 Max 4WD 5-seat 4,700 km and RWD Plus 6-seat 60,000 km. ego --whoami OK @jinba_usedcars. Note: ego threads-publish space p1 renderer hung on first two dry-runs; closed p1 + finished space to force clean rebuild, then dry-run passed (4 attachments/358 chars) before send. Script-returned url was stale DhCLkIemLzE (old Qin PLUS post, 7 hours); read-only profile + detail checks confirmed actual new post DhC-2MCmDMX (1 min ago, full AITO M7 caption, no price digits). current_theme rotated phev-suv->ev."
+    "attempted": "2026-12-18 18:37 CST",
+    "car": "JB-12239 BYD Han 2023 EV Champion Edition 605KM Premium, 55,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhFjPMbm4sv (script returned stale DhC-2MCmDMX = 12-17 AITO M7 post due to profile-fetch timing; corrected by read-only profile + detail checks: profile showed DhFjPMbm4sv at 1 min ago with full BYD Han EV caption, detail page confirmed 4 images + no price digits).",
+    "note": "last_run.attempted was 2026-12-17 18:39 CST (not today) -> theme-rotation branch, current_theme=ev. Site id 748 JB-12239 (2023 BYD Han EV Champion Edition 605KM Premium EV Sedan, 55,000 km) is newest deployed EV not in posted/threads_posted/skipped; spec differs from posted BYD Han 2022 EV 610KM 4WD Premium 40,000 km (JB-11774). ego --whoami OK @jinba_usedcars. 4 webp all RIFF header + converted to JPG -q:v 2 720x540 + PIL verified. caption 337 chars (336 strip), zero price digits. ego dry-run passed (4 attachments/336 chars) before send. Script-returned url was stale DhC-2MCmDMX; read-only profile (DhFjPMbm4sv at 1 min ago) + detail page (hasEV/hasHan/has55000/hasFOB/hasWhatsapp/noPriceDigit all true, imgCount=4) confirmed real post. current_theme rotated ev->petrol-suv."
   },
   "posted": [
+    {
+      "stock": "JB-12239",
+      "model": "BYD Han 2023 EV Champion Edition 605KM Premium",
+      "mileage_km": 55000,
+      "posted_at": "2026-12-18 18:37 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhFjPMbm4sv",
+      "theme": "ev",
+      "note": "Posted 2026-12-18 18:37 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 748, 2023 BYD Han EV Champion Edition 605KM Premium EV Sedan, 55,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 337 chars (336 after strip), no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted 2026-12-17, not today). Newest deployed EV not in posted/threads_posted/skipped; spec differs from posted BYD Han 2022 EV Edition 610KM 4WD Premium 40,000 km (JB-11774). ego dry-run passed (4 attachments/336 chars) before send. Script returned stale link DhC-2MCmDMX (12-17 AITO M7 post, 23 hours ago); read-only profile check showed actual new post DhFjPMbm4sv at 1 min ago with full EV/Han caption, detail page confirmed full caption + 4 images + no price digits. current_theme rotated ev->petrol-suv."
+    },
     {
       "stock": "JB-12300",
       "model": "AITO M7 2026 Range-Extended Ultra 4WD Edition 6-seat 192-line LiDAR",
@@ -384,6 +394,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12239",
+      "model": "BYD Han 2023 EV Champion Edition 605KM Premium",
+      "mileage_km": 55000,
+      "posted_at": "2026-12-18 18:37 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhFjPMbm4sv",
+      "theme": "ev",
+      "note": "Posted 2026-12-18 18:37 CST to Threads @jinba_usedcars via ego. Site id 748, 2023 BYD Han EV Champion Edition 605KM Premium EV Sedan, 55,000 km. 4 JPGs + caption 336 chars, no price numbers. Real post DhFjPMbm4sv confirmed via read-only profile (1 min ago) + detail page (full caption, 4 images, no price digits) after script returned stale DhC-2MCmDMX (12-17 AITO M7 post). Do NOT re-post."
+    },
+    {
       "stock": "JB-12300",
       "model": "AITO M7 2026 Range-Extended Ultra 4WD Edition 6-seat 192-line LiDAR",
       "mileage_km": 11600,
@@ -547,7 +567,7 @@
       "theme": null
     }
   ],
-  "current_theme": "ev",
+  "current_theme": "petrol-suv",
   "theme_order": [
     "phev-suv",
     "ev",
