@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-18 18:37 CST",
-    "car": "JB-12239 BYD Han 2023 EV Champion Edition 605KM Premium, 55,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhFjPMbm4sv (script returned stale DhC-2MCmDMX = 12-17 AITO M7 post due to profile-fetch timing; corrected by read-only profile + detail checks: profile showed DhFjPMbm4sv at 1 min ago with full BYD Han EV caption, detail page confirmed 4 images + no price digits).",
-    "note": "last_run.attempted was 2026-12-17 18:39 CST (not today) -> theme-rotation branch, current_theme=ev. Site id 748 JB-12239 (2023 BYD Han EV Champion Edition 605KM Premium EV Sedan, 55,000 km) is newest deployed EV not in posted/threads_posted/skipped; spec differs from posted BYD Han 2022 EV 610KM 4WD Premium 40,000 km (JB-11774). ego --whoami OK @jinba_usedcars. 4 webp all RIFF header + converted to JPG -q:v 2 720x540 + PIL verified. caption 337 chars (336 strip), zero price digits. ego dry-run passed (4 attachments/336 chars) before send. Script-returned url was stale DhC-2MCmDMX; read-only profile (DhFjPMbm4sv at 1 min ago) + detail page (hasEV/hasHan/has55000/hasFOB/hasWhatsapp/noPriceDigit all true, imgCount=4) confirmed real post. current_theme rotated ev->petrol-suv."
+    "attempted": "2026-12-19 18:42 CST",
+    "car": "JB-12331 Geely Monjaro 2024 2.0TD DCT EVO 2WD Edition, 50,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhIH6epGIGR (script returned stale DhFjPMbm4sv = 12-18 BYD Han post due to profile-fetch timing; corrected by read-only profile checks: newest post DhIH6epGIGR at 8 min ago with full Geely Monjaro Petrol SUV caption, all feature flags true + no price digits).",
+    "note": "last_run.attempted was 2026-12-18 18:37 CST (not today) -> theme-rotation branch, current_theme=petrol-suv. Site id 759 JB-12331 (2024 Geely Monjaro 2.0TD DCT EVO 2WD Edition Petrol SUV, 50,000 km) is newest deployed petrol-suv not in posted/threads_posted/skipped; spec differs from posted Geely Monjaro 2026 Oriental 2.0TD 7,000 km (JB-12022) and Geely Monjaro 2025 Oriental 4WD. ego --whoami OK @jinba_usedcars. 4 webp all RIFF header + converted to JPG -q:v 2 720x540 + PIL verified. caption 323 chars, zero price digits. ego dry-run passed (4 attachments/323 chars) before send. Script-returned url was stale DhFjPMbm4sv; read-only profile (DhIH6epGIGR at 8 min ago) confirmed full Geely Monjaro Petrol SUV caption (hasPetrol/hasMonjaro/hasGeely/has2024/has50000/hasFOB/hasWhatsapp all true, noPriceDigit true). current_theme rotated petrol-suv->pickup-offroad."
   },
   "posted": [
+    {
+      "stock": "JB-12331",
+      "model": "Geely Monjaro 2024 2.0TD DCT EVO 2WD Edition",
+      "mileage_km": 50000,
+      "posted_at": "2026-12-19 18:42 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhIH6epGIGR",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-19 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 759, 2024 Geely Monjaro 2.0TD DCT EVO 2WD Edition Petrol SUV, 50,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 323 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted 2026-12-18, not today). Newest deployed petrol-suv not in posted/threads_posted/skipped; spec differs from posted Geely Monjaro 2026 Oriental 2.0TD 7,000 km (JB-12022). ego dry-run passed (4 attachments/323 chars) before send. Script returned stale link DhFjPMbm4sv (12-18 BYD Han post); read-only profile check showed actual new post DhIH6epGIGR at 8 min ago with full Geely Monjaro Petrol SUV caption, all feature flags true + no price digits. current_theme rotated petrol-suv->pickup-offroad."
+    },
     {
       "stock": "JB-12239",
       "model": "BYD Han 2023 EV Champion Edition 605KM Premium",
@@ -394,6 +404,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12331",
+      "model": "Geely Monjaro 2024 2.0TD DCT EVO 2WD Edition",
+      "mileage_km": 50000,
+      "posted_at": "2026-12-19 18:42 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhIH6epGIGR",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-19 18:42 CST to Threads @jinba_usedcars via ego. Site id 759, 2024 Geely Monjaro 2.0TD DCT EVO 2WD Edition Petrol SUV, 50,000 km. 4 JPGs + caption 323 chars, no price numbers. Real post DhIH6epGIGR confirmed via read-only profile (8 min ago) with full Geely Monjaro Petrol SUV caption, all feature flags true + no price digits, after script returned stale DhFjPMbm4sv (12-18 BYD Han post). Do NOT re-post."
+    },
+    {
       "stock": "JB-12239",
       "model": "BYD Han 2023 EV Champion Edition 605KM Premium",
       "mileage_km": 55000,
@@ -567,7 +587,7 @@
       "theme": null
     }
   ],
-  "current_theme": "petrol-suv",
+  "current_theme": "pickup-offroad",
   "theme_order": [
     "phev-suv",
     "ev",
