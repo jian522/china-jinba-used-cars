@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-19 18:42 CST",
-    "car": "JB-12331 Geely Monjaro 2024 2.0TD DCT EVO 2WD Edition, 50,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhIH6epGIGR (script returned stale DhFjPMbm4sv = 12-18 BYD Han post due to profile-fetch timing; corrected by read-only profile checks: newest post DhIH6epGIGR at 8 min ago with full Geely Monjaro Petrol SUV caption, all feature flags true + no price digits).",
-    "note": "last_run.attempted was 2026-12-18 18:37 CST (not today) -> theme-rotation branch, current_theme=petrol-suv. Site id 759 JB-12331 (2024 Geely Monjaro 2.0TD DCT EVO 2WD Edition Petrol SUV, 50,000 km) is newest deployed petrol-suv not in posted/threads_posted/skipped; spec differs from posted Geely Monjaro 2026 Oriental 2.0TD 7,000 km (JB-12022) and Geely Monjaro 2025 Oriental 4WD. ego --whoami OK @jinba_usedcars. 4 webp all RIFF header + converted to JPG -q:v 2 720x540 + PIL verified. caption 323 chars, zero price digits. ego dry-run passed (4 attachments/323 chars) before send. Script-returned url was stale DhFjPMbm4sv; read-only profile (DhIH6epGIGR at 8 min ago) confirmed full Geely Monjaro Petrol SUV caption (hasPetrol/hasMonjaro/hasGeely/has2024/has50000/hasFOB/hasWhatsapp all true, noPriceDigit true). current_theme rotated petrol-suv->pickup-offroad."
+    "attempted": "2026-12-20 18:42 CST",
+    "car": "JB-11888 Tank 300 2023 Edition 2.0T, 76,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhKs2iyG2al (script returned stale DhIH6epGIGR = 12-19 Geely Monjaro post due to profile-fetch timing; corrected by read-only profile check: newest post DhKs2iyG2al at 6 min ago with full Tank 300 Pickup & Off-Road caption, all feature flags true + no price digits).",
+    "note": "last_run.attempted was 2026-12-19 18:42 CST (not today) -> theme-rotation branch, current_theme=pickup-offroad. Site id 703 JB-11888 (2023 Tank 300 2.0T Petrol off-road SUV, 76,000 km) is newest deployed pickup-offroad not in posted/threads_posted/skipped; id=742 JB-12198 (2021 Tank 300 56,000km) is exact spec duplicate of posted JB-12043 -> skipped; spec differs from posted Tank 300 2021 56,000km (JB-12043). ego --whoami OK @jinba_usedcars. 4 webp all RIFF header + converted to JPG -q:v 2 720x540 + PIL verified. caption 323 chars, zero price digits. ego dry-run passed (4 attachments/323 chars) before send. Script-returned url was stale DhIH6epGIGR; read-only profile (DhKs2iyG2al at 6 min ago) confirmed full Pickup & Off-Road/Tank 300 caption (hasPickup/hasTank/has2023/has76000/hasFOB/hasWhatsapp all true, noPriceDigit true). current_theme rotated pickup-offroad->sedan."
   },
   "posted": [
+    {
+      "stock": "JB-11888",
+      "model": "Tank 300 2023 Edition 2.0T",
+      "mileage_km": 76000,
+      "posted_at": "2026-12-20 18:42 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhKs2iyG2al",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-20 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 703, 2023 Tank 300 2.0T Petrol off-road SUV, 76,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 323 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted 2026-12-19, not today). Newest deployed pickup-offroad not in posted/threads_posted/skipped; id=742 JB-12198 Tank 300 2021 56,000km is exact spec duplicate of posted JB-12043 -> skipped. Spec differs from posted Tank 300 2021 56,000km (JB-12043). ego dry-run passed (4 attachments/323 chars) before send. Script returned stale DhIH6epGIGR (12-19 Geely Monjaro post); read-only profile check showed actual new post DhKs2iyG2al at 6 min ago with full Pickup & Off-Road/Tank 300 caption, all feature flags true + no price digits. current_theme rotated pickup-offroad->sedan."
+    },
     {
       "stock": "JB-12331",
       "model": "Geely Monjaro 2024 2.0TD DCT EVO 2WD Edition",
@@ -404,6 +414,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-11888",
+      "model": "Tank 300 2023 Edition 2.0T",
+      "mileage_km": 76000,
+      "posted_at": "2026-12-20 18:42 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhKs2iyG2al",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-20 18:42 CST to Threads @jinba_usedcars via ego. Site id 703, 2023 Tank 300 2.0T Petrol off-road SUV, 76,000 km. 4 JPGs + caption 323 chars, no price numbers. Real post DhKs2iyG2al confirmed via read-only profile (6 min ago) with full Pickup & Off-Road/Tank 300 caption, all feature flags true + no price digits, after script returned stale DhIH6epGIGR (12-19 Geely Monjaro post). Do NOT re-post."
+    },
+    {
       "stock": "JB-12331",
       "model": "Geely Monjaro 2024 2.0TD DCT EVO 2WD Edition",
       "mileage_km": 50000,
@@ -587,7 +607,7 @@
       "theme": null
     }
   ],
-  "current_theme": "pickup-offroad",
+  "current_theme": "sedan",
   "theme_order": [
     "phev-suv",
     "ev",
@@ -596,6 +616,11 @@
     "sedan"
   ],
   "skipped": [
+    {
+      "stock": "JB-12198",
+      "reason": "Site id 742, Tank 300 2021 Edition 2.0T, 56,000 km - exact spec duplicate of JB-12043 already posted to Threads 2026-12-02. Excluded from pickup-offroad selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-20 18:42 CST"
+    },
     {
       "stock": "JB-12105",
       "reason": "Site id 731, BYD Seagull 2025 305km Vitality, 51,000 km - exact spec duplicate of JB-11919 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
