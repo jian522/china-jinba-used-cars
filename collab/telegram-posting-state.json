@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-22 11:36 CST",
-    "car": "JB-11364 BYD Qin PLUS 2023 Champion Edition DM-i 55KM, 110,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhPGVrvGL6e (script returned stale DhKs2iyG2al = 12-20 Tank 300 post due to profile-fetch timing; corrected by read-only profile check: newest post DhPGVrvGL6e at 1 min ago with full Sedan/Qin PLUS Champion 110,000km caption, no price digits).",
-    "note": "last_run.attempted was 2026-12-20 18:42 CST (not today) -> theme-rotation branch, current_theme=sedan. Site id 637 JB-11364 BYD Qin PLUS 2023 Champion Edition DM-i 55KM PHEV Sedan, 110,000 km - newest deployed sedan not in posted/threads_posted/skipped; all already-posted Qin PLUS are 2024 Edition (23,000/26,000/39,000 km) so spec differs. Higher-id sedans id=749 JB-12240 (39,000km) and id=733 JB-12116 (39,000km) are exact spec duplicates of posted JB-11930 -> skipped. ego --whoami OK @jinba_usedcars. 4 webp all RIFF header + converted to JPG -q:v 2 720x540 + PIL verified. caption 343 chars (342 strip), zero price digits. ego dry-run passed (4 attachments/342 chars) before send. Script-returned url was stale DhKs2iyG2al (12-20 Tank 300); read-only profile (DhPGVrvGL6e at 1 min ago) confirmed full Sedan/Qin PLUS caption + no price digits. current_theme rotated sedan->phev-suv."
+    "attempted": "2026-12-22 18:42 CST",
+    "car": "JB-12290 Li Auto L6 2024 Pro, 38,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhP3DbFG_kA (script returned stale DhPGVrvGL6e = 11:36 Qin PLUS post due to profile-fetch timing; corrected by read-only profile check: newest post DhP3DbFG_kA at 1 min ago with full PHEV SUV/Li Auto L6 Pro 38,000 km caption, no price digits).",
+    "note": "Same-day second trigger: last_run.attempted was 2026-12-22 11:36 CST (today) but last_run.car JB-11364 was already posted by this automation at 11:36 -> per no-duplicate rule degraded to theme rotation current_theme=phev-suv. Site id 754 JB-12290 Li Auto L6 2024 Pro PHEV SUV, 38,000 km - newest deployed PHEV SUV not in posted/threads_posted/skipped; posted Li Auto L6 2024 Pro is 6,000 km so mileage differs. ego --whoami OK @jinba_usedcars. 4 webp all RIFF header + converted to JPG -q:v 2 720x540 + PIL verified. caption 350 chars, zero price digits. ego dry-run passed (4 attachments/350 chars) before send. Script-returned url was stale DhPGVrvGL6e; read-only profile (DhP3DbFG_kA at 1 min ago) confirmed full PHEV SUV/Li Auto L6 Pro caption + no price digits. current_theme rotated phev-suv->ev."
   },
   "posted": [
+    {
+      "stock": "JB-12290",
+      "model": "Li Auto L6 2024 Pro",
+      "mileage_km": 38000,
+      "posted_at": "2026-12-22 18:42 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhP3DbFG_kA",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-22 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 754, 2024 Li Auto L6 Pro PHEV SUV, 38,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 350 chars, no price numbers, FOB Price on Request. Same-day second trigger: last_run.attempted was 2026-12-22 11:36 CST (today) but last_run.car JB-11364 was already posted by this automation at 11:36 -> per no-duplicate rule degraded to theme rotation current_theme=phev-suv. Newest deployed PHEV SUV not in posted/threads_posted/skipped; posted Li Auto L6 2024 Pro is 6,000 km so mileage differs. ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/350 chars) before send. Script returned stale DhPGVrvGL6e (11:36 Qin PLUS post); read-only profile check showed actual new post DhP3DbFG_kA at 1 min ago with full PHEV SUV/Li Auto L6 Pro 38,000 km caption, no price digits. current_theme rotated phev-suv->ev."
+    },
     {
       "stock": "JB-11364",
       "model": "BYD Qin PLUS 2023 Champion Edition DM-i 55KM",
@@ -424,6 +434,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12290",
+      "model": "Li Auto L6 2024 Pro",
+      "mileage_km": 38000,
+      "posted_at": "2026-12-22 18:42 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhP3DbFG_kA",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-22 18:42 CST to Threads @jinba_usedcars via ego. Site id 754, 2024 Li Auto L6 Pro PHEV SUV, 38,000 km. 4 JPGs + caption 350 chars, no price numbers. Real post DhP3DbFG_kA confirmed via read-only profile (1 min ago) with full PHEV SUV/Li Auto L6 Pro 38,000 km caption, no price digits, after script returned stale DhPGVrvGL6e (11:36 Qin PLUS post). Do NOT re-post."
+    },
+    {
       "stock": "JB-11364",
       "model": "BYD Qin PLUS 2023 Champion Edition DM-i 55KM",
       "mileage_km": 110000,
@@ -627,7 +647,7 @@
       "theme": null
     }
   ],
-  "current_theme": "phev-suv",
+  "current_theme": "ev",
   "theme_order": [
     "phev-suv",
     "ev",
