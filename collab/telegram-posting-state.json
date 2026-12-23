@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-22 18:42 CST",
-    "car": "JB-12290 Li Auto L6 2024 Pro, 38,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhP3DbFG_kA (script returned stale DhPGVrvGL6e = 11:36 Qin PLUS post due to profile-fetch timing; corrected by read-only profile check: newest post DhP3DbFG_kA at 1 min ago with full PHEV SUV/Li Auto L6 Pro 38,000 km caption, no price digits).",
-    "note": "Same-day second trigger: last_run.attempted was 2026-12-22 11:36 CST (today) but last_run.car JB-11364 was already posted by this automation at 11:36 -> per no-duplicate rule degraded to theme rotation current_theme=phev-suv. Site id 754 JB-12290 Li Auto L6 2024 Pro PHEV SUV, 38,000 km - newest deployed PHEV SUV not in posted/threads_posted/skipped; posted Li Auto L6 2024 Pro is 6,000 km so mileage differs. ego --whoami OK @jinba_usedcars. 4 webp all RIFF header + converted to JPG -q:v 2 720x540 + PIL verified. caption 350 chars, zero price digits. ego dry-run passed (4 attachments/350 chars) before send. Script-returned url was stale DhPGVrvGL6e; read-only profile (DhP3DbFG_kA at 1 min ago) confirmed full PHEV SUV/Li Auto L6 Pro caption + no price digits. current_theme rotated phev-suv->ev."
+    "attempted": "2026-12-23 18:42 CST",
+    "car": "JB-12209 BYD Yuan PLUS 2022 510KM Flagship, 46,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhSbM-ioKMu (script returned stale DhP3DbFG_kA = 12-22 Li Auto L6 post due to profile-fetch timing; corrected by read-only profile/post check: newest post DhSbM-ioKMu at 6 min ago with full EV Series/Yuan PLUS 510KM Flagship 46,000 km caption, 4 carousel images, no price digits, no duplicate posts).",
+    "note": "Posted 2026-12-23 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 745, 2022 BYD Yuan PLUS 510KM Flagship EV SUV, 46,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 347 chars, no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted 2026-12-22, not today). Newest deployed EV not in posted/threads_posted/skipped: id=748 JB-12239 already posted 12-18; id=747 JB-12229 and id=746 JB-12219 are exact spec duplicates of posted JB-11764 / JB-11909 -> skipped. ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/347 chars) before send. Script returned stale DhP3DbFG_kA (12-22 Li Auto L6 post); read-only profile check showed actual new post DhSbM-ioKMu at 6 min ago with full EV Series/Yuan PLUS 510KM Flagship 46,000 km caption + 4 carousel images, zero price digits, no duplicate posts. current_theme rotated ev->petrol-suv."
   },
   "posted": [
+    {
+      "stock": "JB-12209",
+      "model": "BYD Yuan PLUS 2022 510KM Flagship",
+      "mileage_km": 46000,
+      "posted_at": "2026-12-23 18:42 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhSbM-ioKMu",
+      "theme": "ev",
+      "note": "Posted 2026-12-23 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 745, 2022 BYD Yuan PLUS 510KM Flagship EV SUV, 46,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 347 chars, no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted 2026-12-22, not today). Newest deployed EV not in posted/threads_posted/skipped: id=748 JB-12239 already posted 12-18; id=747 JB-12229 and id=746 JB-12219 are exact spec duplicates of posted JB-11764 / JB-11909 -> skipped. ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/347 chars) before send. Script returned stale DhP3DbFG_kA (12-22 Li Auto L6 post); read-only profile check showed actual new post DhSbM-ioKMu at 6 min ago with full EV Series/Yuan PLUS 510KM Flagship 46,000 km caption + 4 carousel images, zero price digits, no duplicate posts. current_theme rotated ev->petrol-suv."
+    },
     {
       "stock": "JB-12290",
       "model": "Li Auto L6 2024 Pro",
@@ -434,6 +444,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12209",
+      "model": "BYD Yuan PLUS 2022 510KM Flagship",
+      "mileage_km": 46000,
+      "posted_at": "2026-12-23 18:42 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhSbM-ioKMu",
+      "theme": "ev",
+      "note": "Posted 2026-12-23 18:42 CST to Threads @jinba_usedcars via ego. Site id 745, 2022 BYD Yuan PLUS 510KM Flagship EV SUV, 46,000 km. 4 JPGs + caption 347 chars, no price numbers. Real post DhSbM-ioKMu confirmed via read-only profile/post check (6 min ago) with full EV Series/Yuan PLUS 510KM Flagship caption, 4 carousel images, no price digits, after script returned stale DhP3DbFG_kA. Do NOT re-post."
+    },
+    {
       "stock": "JB-12290",
       "model": "Li Auto L6 2024 Pro",
       "mileage_km": 38000,
@@ -647,7 +667,7 @@
       "theme": null
     }
   ],
-  "current_theme": "ev",
+  "current_theme": "petrol-suv",
   "theme_order": [
     "phev-suv",
     "ev",
@@ -656,6 +676,16 @@
     "sedan"
   ],
   "skipped": [
+    {
+      "stock": "JB-12229",
+      "reason": "Site id 747, BYD Seagull 2025 Smart Driving 305km Edition, 20,000 km - exact spec duplicate of JB-11764 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-23 18:42 CST"
+    },
+    {
+      "stock": "JB-12219",
+      "reason": "Site id 746, BYD Dolphin 2021 401km Edition, 30,000 km - exact spec duplicate of JB-11909 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-23 18:42 CST"
+    },
     {
       "stock": "JB-12240",
       "reason": "Site id 749, BYD Qin PLUS 2024 Edition DM-i 55KM, 39,000 km - exact spec duplicate of JB-11930 already posted to Threads 2026-11-26. Excluded from sedan selection to avoid duplicate listing.",
