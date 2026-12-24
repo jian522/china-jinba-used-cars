@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-23 18:42 CST",
-    "car": "JB-12209 BYD Yuan PLUS 2022 510KM Flagship, 46,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhSbM-ioKMu (script returned stale DhP3DbFG_kA = 12-22 Li Auto L6 post due to profile-fetch timing; corrected by read-only profile/post check: newest post DhSbM-ioKMu at 6 min ago with full EV Series/Yuan PLUS 510KM Flagship 46,000 km caption, 4 carousel images, no price digits, no duplicate posts).",
-    "note": "Posted 2026-12-23 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 745, 2022 BYD Yuan PLUS 510KM Flagship EV SUV, 46,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 347 chars, no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted 2026-12-22, not today). Newest deployed EV not in posted/threads_posted/skipped: id=748 JB-12239 already posted 12-18; id=747 JB-12229 and id=746 JB-12219 are exact spec duplicates of posted JB-11764 / JB-11909 -> skipped. ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/347 chars) before send. Script returned stale DhP3DbFG_kA (12-22 Li Auto L6 post); read-only profile check showed actual new post DhSbM-ioKMu at 6 min ago with full EV Series/Yuan PLUS 510KM Flagship 46,000 km caption + 4 carousel images, zero price digits, no duplicate posts. current_theme rotated ev->petrol-suv."
+    "attempted": "2026-12-24 18:35 CST",
+    "car": "JB-12321 Geely Boyue L 2024 Facelift 1.5TD DCT Premium, 10,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhU_460G4ui (script returned stale DhSbM-ioKMu = 12-23 Yuan PLUS post due to profile-fetch timing; corrected by read-only profile check: newest post DhU_460G4ui at 1 min ago with full Petrol SUV/Geely Boyue L Facelift 10,000 km caption, no price digits, no duplicate posts).",
+    "note": "Posted 2026-12-24 18:35 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 758, 2024 Geely Boyue L Facelift 1.5TD DCT Premium Petrol SUV, 10,000 km, stock JB-12321. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 345 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted 2026-12-23, not today). Newest deployed petrol-suv not in posted/threads_posted/skipped: id=759 JB-12331 already posted 12-19; id=758 JB-12321 selected. ego dry-run passed (4 attachments/345 chars) before send. Script returned stale DhSbM-ioKMu (12-23 Yuan PLUS post); read-only profile check confirmed actual new post DhU_460G4ui at 1 min ago with full Petrol SUV/Geely Boyue L Facelift 10,000 km caption, no price digits, no duplicate posts. current_theme rotated petrol-suv->pickup-offroad."
   },
   "posted": [
+    {
+      "stock": "JB-12321",
+      "model": "Geely Boyue L 2024 Facelift 1.5TD DCT Premium",
+      "mileage_km": 10000,
+      "posted_at": "2026-12-24 18:35 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhU_460G4ui",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-24 18:35 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 758, 2024 Geely Boyue L Facelift 1.5TD DCT Premium Petrol SUV, 10,000 km, stock JB-12321. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 345 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted 2026-12-23, not today). Newest deployed petrol-suv not in posted/threads_posted/skipped: id=759 JB-12331 already posted 12-19; id=758 JB-12321 selected. ego dry-run passed (4 attachments/345 chars) before send. Script returned stale DhSbM-ioKMu (12-23 Yuan PLUS post); read-only profile check confirmed actual new post DhU_460G4ui at 1 min ago with full Petrol SUV/Geely Boyue L Facelift 10,000 km caption, no price digits, no duplicate posts. current_theme rotated petrol-suv->pickup-offroad."
+    },
     {
       "stock": "JB-12209",
       "model": "BYD Yuan PLUS 2022 510KM Flagship",
@@ -444,6 +454,16 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12321",
+      "model": "Geely Boyue L 2024 Facelift 1.5TD DCT Premium",
+      "mileage_km": 10000,
+      "posted_at": "2026-12-24 18:35 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhU_460G4ui",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-24 18:35 CST to Threads @jinba_usedcars via ego. Site id 758, 2024 Geely Boyue L Facelift 1.5TD DCT Premium Petrol SUV, 10,000 km. 4 JPGs + caption 345 chars, no price numbers. Real post DhU_460G4ui confirmed via read-only profile (1 min ago) with full Petrol SUV/Geely Boyue L Facelift 10,000 km caption, no price digits, after script returned stale DhSbM-ioKMu. Do NOT re-post."
+    },
+    {
       "stock": "JB-12209",
       "model": "BYD Yuan PLUS 2022 510KM Flagship",
       "mileage_km": 46000,
@@ -667,7 +687,7 @@
       "theme": null
     }
   ],
-  "current_theme": "petrol-suv",
+  "current_theme": "pickup-offroad",
   "theme_order": [
     "phev-suv",
     "ev",
