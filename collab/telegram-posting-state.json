@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-24 18:35 CST",
-    "car": "JB-12321 Geely Boyue L 2024 Facelift 1.5TD DCT Premium, 10,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhU_460G4ui (script returned stale DhSbM-ioKMu = 12-23 Yuan PLUS post due to profile-fetch timing; corrected by read-only profile check: newest post DhU_460G4ui at 1 min ago with full Petrol SUV/Geely Boyue L Facelift 10,000 km caption, no price digits, no duplicate posts).",
-    "note": "Posted 2026-12-24 18:35 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 758, 2024 Geely Boyue L Facelift 1.5TD DCT Premium Petrol SUV, 10,000 km, stock JB-12321. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 345 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted 2026-12-23, not today). Newest deployed petrol-suv not in posted/threads_posted/skipped: id=759 JB-12331 already posted 12-19; id=758 JB-12321 selected. ego dry-run passed (4 attachments/345 chars) before send. Script returned stale DhSbM-ioKMu (12-23 Yuan PLUS post); read-only profile check confirmed actual new post DhU_460G4ui at 1 min ago with full Petrol SUV/Geely Boyue L Facelift 10,000 km caption, no price digits, no duplicate posts. current_theme rotated petrol-suv->pickup-offroad."
+    "attempted": "2026-12-25 18:47 CST",
+    "car": "JB-11487 Great Wall Poer 2023 2.0T Passenger Automatic Diesel 4WD GW4D20M, 8,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhXmQtzGw_F (script returned stale DhU_460G4ui = 12-24 Boyue L post due to profile-fetch timing; corrected by read-only profile check: newest post DhXmQtzGw_F at 1 min ago with 4 images and full Pickup & Off-Road/Great Wall Poer 8,000 km caption, no price digits, no duplicates).",
+    "note": "Posted 2026-12-25 18:47 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 652, 2023 Great Wall Poer 2.0T Passenger Automatic Diesel 4WD GW4D20M Pickup, 8,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 385 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted 2026-12-24, not today). Newest pickup-offroad not in posted/threads_posted/skipped: id=743 JB-12208 already posted 12-12; id=742 JB-12198 skipped 12-20 (dup JB-12043); id=724 JB-12053 skipped 12-02 (dup JB-11898); id=723 JB-12043 already posted; id=704 JB-11898 posted; id=703 JB-11888 posted; id=700/699 dup of JB-11898/JB-11888; id=683/679/667 JB-11733/11702/11601 Tank 300 2023 28,000km dup-spec of posted JB-11888 (same year/model/spec, different mileage only); id=668 JB-11611 posted; id=652 JB-11487 selected (unique diesel 4WD passenger GW4D20M, 8,000 km, not previously posted). Dry-run passed after 2 transient failures (setInputFiles timed out: dialog not yet open after 4s wait) - 3rd attempt 4 attachments/385 chars. Script returned stale link DhU_460G4ui (12-24 Boyue L post) again; read-only profile check confirmed actual new post DhXmQtzGw_F (1 min ago) with 4 carousel images 245x183, full Pickup & Off-Road / Great Wall Poer 8,000 km caption, no price digits, no duplicate posts. current_theme rotated pickup-offroad->sedan."
   },
   "posted": [
+    {
+      "stock": "JB-11487",
+      "model": "Great Wall Poer 2023 2.0T Passenger Automatic Diesel 4WD GW4D20M",
+      "mileage_km": 8000,
+      "posted_at": "2026-12-25 18:47 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhXmQtzGw_F",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-25 18:47 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 652, 2023 Great Wall Poer 2.0T Passenger Automatic Diesel 4WD GW4D20M Pickup, 8,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 385 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted 2026-12-24, not today). Newest pickup-offroad not in posted/threads_posted/skipped: id=743 JB-12208 already posted 12-12; id=742 JB-12198 skipped 12-20 (dup JB-12043); id=724 JB-12053 skipped 12-02 (dup JB-11898); id=723 JB-12043 already posted; id=704 JB-11898 posted; id=703 JB-11888 posted; id=700/699 dup of JB-11898/JB-11888; id=683/679/667 JB-11733/11702/11601 Tank 300 2023 28,000km dup-spec of posted JB-11888 (same year/model/spec, different mileage only); id=668 JB-11611 posted; id=652 JB-11487 selected (unique diesel 4WD passenger GW4D20M, 8,000 km, not previously posted). Dry-run passed after 2 transient failures (setInputFiles timed out: dialog not yet open after 4s wait) - 3rd attempt 4 attachments/385 chars. Script returned stale link DhU_460G4ui (12-24 Boyue L post) again; read-only profile check confirmed actual new post DhXmQtzGw_F (1 min ago) with 4 carousel images 245x183, full Pickup & Off-Road / Great Wall Poer 8,000 km caption, no price digits, no duplicate posts. current_theme rotated pickup-offroad->sedan."
+    },
     {
       "stock": "JB-12321",
       "model": "Geely Boyue L 2024 Facelift 1.5TD DCT Premium",
@@ -454,6 +464,15 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-11487",
+      "model": "Great Wall Poer 2023 2.0T Passenger Automatic Diesel 4WD GW4D20M",
+      "mileage_km": 8000,
+      "posted_at": "2026-12-25 18:47 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhXmQtzGw_F",
+      "note": "Posted 2026-12-25 18:47 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 652, 2023 Great Wall Poer 2.0T Passenger Automatic Diesel 4WD GW4D20M Pickup, 8,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 385 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted 2026-12-24, not today). Newest pickup-offroad not in posted/threads_posted/skipped: id=743 JB-12208 already posted 12-12; id=742 JB-12198 skipped 12-20 (dup JB-12043); id=724 JB-12053 skipped 12-02 (dup JB-11898); id=723 JB-12043 already posted; id=704 JB-11898 posted; id=703 JB-11888 posted; id=700/699 dup of JB-11898/JB-11888; id=683/679/667 JB-11733/11702/11601 Tank 300 2023 28,000km dup-spec of posted JB-11888 (same year/model/spec, different mileage only); id=668 JB-11611 posted; id=652 JB-11487 selected (unique diesel 4WD passenger GW4D20M, 8,000 km, not previously posted). Dry-run passed after 2 transient failures (setInputFiles timed out: dialog not yet open after 4s wait) - 3rd attempt 4 attachments/385 chars. Script returned stale link DhU_460G4ui (12-24 Boyue L post) again; read-only profile check confirmed actual new post DhXmQtzGw_F (1 min ago) with 4 carousel images 245x183, full Pickup & Off-Road / Great Wall Poer 8,000 km caption, no price digits, no duplicate posts. current_theme rotated pickup-offroad->sedan."
+    },
+    {
       "stock": "JB-12321",
       "model": "Geely Boyue L 2024 Facelift 1.5TD DCT Premium",
       "mileage_km": 10000,
@@ -687,7 +706,7 @@
       "theme": null
     }
   ],
-  "current_theme": "pickup-offroad",
+  "current_theme": "sedan",
   "theme_order": [
     "phev-suv",
     "ev",
