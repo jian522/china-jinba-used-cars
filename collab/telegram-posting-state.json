@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-28 15:44 CST",
-    "car": "JB-10144 BYD Qin PLUS 2025 DM-i Smart Driving 55KM, 10,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/Dhe_f8KG07e (send step warned '已发布但未抓到链接'; confirmed by read-only profile + post page check: 4 carousel images, full Sedan caption, no price digits, no duplicates).",
-    "note": "Posted 2026-12-28 15:44 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 491, 2025 BYD Qin PLUS DM-i Smart Driving 55KM Sedan, 10,000 km, stock JB-10144. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 340 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted 2026-12-25, not today). Newest sedan on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id=753 JB-12280 posted; id=748 JB-12239 posted; id=733 JB-12116 and id=732 JB-12115 and id=728 JB-12084 skipped (exact spec dup); id=709 JB-11930 posted; id=688 JB-11774 posted; id=673 JB-11651 posted; id=637 JB-11364 posted; id=672/657/636/597/592/568/549/548/507/506 all exact spec dups of posted Han 2022 EV 40,000km / Qin PLUS 2024 23,000km; id=491 JB-10144 selected (2025 model year DM-i Smart Driving 55KM, 10,000 km - unique spec, never posted). Env note: repo now lives at F:\\Archive_历史归档\\02_历史封存项目\\二手车出口网站 (D: has symlinks only, no .git); git fetch/merge origin/main clean (up to date at 42f8dbb49). ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/340 chars). Send returned '[warn] 已发布但未抓到链接' (url empty) -> read-only profile check confirmed new post Dhe_f8KG07e at 1 min ago; post page shows 4 carousel images (245x183) and full Sedan / 2025 BYD Qin PLUS DM-i Smart Driving 55KM 10,000 km caption, no price digits, no duplicate posts. NOT reposted. current_theme rotated sedan->phev-suv."
+    "attempted": "2026-12-28 18:52 CST",
+    "car": "JB-12362 AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhfUhqWGzlJ (script returned stale link Dhe_f8KG07e; confirmed by read-only profile + post page check: 4 carousel images, full PHEV SUV caption, no price digits, no duplicates).",
+    "note": "Posted 2026-12-28 18:52 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 763, 2026 AITO M7 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km, stock JB-12362. Theme phev-suv (rotation after sedan). Newest phev-suv on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 763 NEW; id 762/761 NEW but older; id 755/754/736 already posted. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 291 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 291 chars) then send; script returned stale link Dhe_f8KG07e (15:44 Qin PLUS post), so verified by read-only profile + post page: new post DhfUhqWGzlJ (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate)."
   },
   "posted": [
+    {
+      "stock": "JB-12362",
+      "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
+      "mileage_km": 17000,
+      "posted_at": "2026-12-28 18:52 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhfUhqWGzlJ",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-28 18:52 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 763, 2026 AITO M7 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km, stock JB-12362. Theme phev-suv (rotation after sedan). Newest phev-suv on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 763 NEW; id 762/761 NEW but older; id 755/754/736 already posted. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 291 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 291 chars) then send; script returned stale link Dhe_f8KG07e (15:44 Qin PLUS post), so verified by read-only profile + post page: new post DhfUhqWGzlJ (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate)."
+    },
     {
       "stock": "JB-10144",
       "model": "BYD Qin PLUS 2025 DM-i Smart Driving 55KM",
@@ -474,6 +484,17 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12362",
+      "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
+      "mileage_km": 17000,
+      "posted_at": "2026-12-28 18:52 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhfUhqWGzlJ",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-28 18:52 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 763, 2026 AITO M7 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km, stock JB-12362. Theme phev-suv (rotation after sedan). Newest phev-suv on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 763 NEW; id 762/761 NEW but older; id 755/754/736 already posted. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 291 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 291 chars) then send; script returned stale link Dhe_f8KG07e (15:44 Qin PLUS post), so verified by read-only profile + post page: new post DhfUhqWGzlJ (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate).",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars"
+    },
+    {
       "stock": "JB-10144",
       "model": "BYD Qin PLUS 2025 DM-i Smart Driving 55KM",
       "mileage_km": 10000,
@@ -725,7 +746,7 @@
       "theme": null
     }
   ],
-  "current_theme": "phev-suv",
+  "current_theme": "ev",
   "theme_order": [
     "phev-suv",
     "ev",
