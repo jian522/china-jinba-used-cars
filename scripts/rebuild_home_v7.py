@@ -20,14 +20,15 @@ import shutil
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(r'D:\二手车出口网站\scripts')))
+_HERE = Path(__file__).resolve()
+sys.path.insert(0, str(_HERE.parent))
 from seo_content import CAR_COPY
 from company_profile import ADDRESS, HOME, BUYER_LABEL, BUYER_PATH, organization_script
 from search_landing import resource_links, home_discovery
 from shop_catalog_links import catalog_link, model_links
 import telegram_block as _tg
 
-ROOT = Path(r'D:\二手车出口网站')
+ROOT = _HERE.parents[1]
 BACKUP = ROOT / '.workbuddy' / 'backup_home'
 PHOTO_AUDIT = ROOT / 'data' / 'photo-audit.json'
 DOMAIN = 'https://jinbacars.com'
