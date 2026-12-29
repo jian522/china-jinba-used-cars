@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-28 18:52 CST",
-    "car": "JB-12362 AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km",
-    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhfUhqWGzlJ (script returned stale link Dhe_f8KG07e; confirmed by read-only profile + post page check: 4 carousel images, full PHEV SUV caption, no price digits, no duplicates).",
-    "note": "Posted 2026-12-28 18:52 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 763, 2026 AITO M7 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km, stock JB-12362. Theme phev-suv (rotation after sedan). Newest phev-suv on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 763 NEW; id 762/761 NEW but older; id 755/754/736 already posted. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 291 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 291 chars) then send; script returned stale link Dhe_f8KG07e (15:44 Qin PLUS post), so verified by read-only profile + post page: new post DhfUhqWGzlJ (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate)."
+    "attempted": "2026-12-29 17:37 CST",
+    "car": "JB-11620 BYD Yuan PLUS 2024 Edition 510KM Beyond, 27,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhhxSD3mPkL (script returned stale link DhfUhqWGzlJ; first send attempt did not publish (no new post, no draft), retried once and verified by read-only profile + post page check: 4 carousel images, full EV caption, no price digits, no duplicates).",
+    "note": "Posted 2026-12-29 17:37 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 669, 2024 BYD Yuan PLUS Edition 510KM Beyond, 27,000 km, stock JB-11620. Theme ev (rotation after phev-suv). Newest ev on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 748/745 posted; 747/746/732/731/730/729/728 skipped (exact spec dup); 727 (Seagull 2025 Vitality 51,000km, dup JB-11919), 726 (Dolphin 2021 401km 30,000km, dup JB-11909), 725 (Yuan PLUS 2022 430KM 74,000km, dup JB-11744), 672 (Han 2022 610KM 4WD 40,000km, dup JB-11774) skipped as exact spec dups; 669 NEW. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 294 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 294 chars); first send attempt returned stale link DhfUhqWGzlJ and read-only checks showed no new post and no draft, so retried once; retry published and verified by read-only profile + post page: DhhxSD3mPkL (1 min, 4 carousel images 245x183, full EV caption, no price digits, no duplicate)."
   },
   "posted": [
+    {
+      "stock": "JB-11620",
+      "model": "BYD Yuan PLUS 2024 Edition 510KM Beyond",
+      "mileage_km": 27000,
+      "posted_at": "2026-12-29 17:37 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhhxSD3mPkL",
+      "theme": "ev",
+      "note": "Posted 2026-12-29 17:37 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 669, 2024 BYD Yuan PLUS Edition 510KM Beyond, 27,000 km, stock JB-11620. Theme ev (rotation after phev-suv). Newest ev on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 748/745 posted; 747/746/732/731/730/729/728 skipped (exact spec dup); 727 (Seagull 2025 Vitality 51,000km, dup JB-11919), 726 (Dolphin 2021 401km 30,000km, dup JB-11909), 725 (Yuan PLUS 2022 430KM 74,000km, dup JB-11744), 672 (Han 2022 610KM 4WD 40,000km, dup JB-11774) skipped as exact spec dups; 669 NEW. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 294 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 294 chars); first send attempt returned stale link DhfUhqWGzlJ and read-only checks showed no new post and no draft, so retried once; retry published and verified by read-only profile + post page: DhhxSD3mPkL (1 min, 4 carousel images 245x183, full EV caption, no price digits, no duplicate)."
+    },
     {
       "stock": "JB-12362",
       "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
@@ -484,6 +494,17 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-11620",
+      "model": "BYD Yuan PLUS 2024 Edition 510KM Beyond",
+      "mileage_km": 27000,
+      "posted_at": "2026-12-29 17:37 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhhxSD3mPkL",
+      "theme": "ev",
+      "note": "Posted 2026-12-29 17:37 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 669, 2024 BYD Yuan PLUS Edition 510KM Beyond, 27,000 km, stock JB-11620. Theme ev (rotation after phev-suv). Newest ev on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 748/745 posted; 747/746/732/731/730/729/728 skipped (exact spec dup); 727 (Seagull 2025 Vitality 51,000km, dup JB-11919), 726 (Dolphin 2021 401km 30,000km, dup JB-11909), 725 (Yuan PLUS 2022 430KM 74,000km, dup JB-11744), 672 (Han 2022 610KM 4WD 40,000km, dup JB-11774) skipped as exact spec dups; 669 NEW. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 294 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 294 chars); first send attempt returned stale link DhfUhqWGzlJ and read-only checks showed no new post and no draft, so retried once; retry published and verified by read-only profile + post page: DhhxSD3mPkL (1 min, 4 carousel images 245x183, full EV caption, no price digits, no duplicate).",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars"
+    },
+    {
       "stock": "JB-12362",
       "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
       "mileage_km": 17000,
@@ -746,7 +767,7 @@
       "theme": null
     }
   ],
-  "current_theme": "ev",
+  "current_theme": "petrol-suv",
   "theme_order": [
     "phev-suv",
     "ev",
