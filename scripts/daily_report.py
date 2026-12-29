@@ -77,10 +77,15 @@ def today_daily_commit(date_str: str) -> tuple[str, list[str], str]:
                 "--grep=daily:", "--pretty=format:%H\x1f%s"])
     if not out:
         return "", [], ""
-    first = out.splitlines()[0]
-    sha, _, subject = first.partition("\x1f")
-    ids = re.findall(r"JB-\d+", subject)
-    return sha, ids, subject
+    # push_api finish 也会生成一条不含 JB 号的 daily: 提交，且时间更晚；
+    # 优先取含 JB- 编号的那条，避免误判为"上架 0 台"。
+    candidates = [line.partition("\x1f") for line in out.splitlines()]
+    for sha, _, subject in candidates:
+        ids = re.findall(r"JB-\d+", subject)
+        if ids:
+            return sha, ids, subject
+    sha, _, subject = candidates[0]
+    return sha, [], subject
 
 
 def build(date_str: str, expect_min: int, expect_max: int, extra: dict,
