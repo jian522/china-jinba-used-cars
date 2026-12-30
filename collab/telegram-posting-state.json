@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-29 18:37 CST",
-    "car": "JB-12393 Geely Monjaro 2026 Oriental Edition 2.0TD Automatic Premium, 0 km",
-    "result": "complete - published to Threads @jinba_usedcars. Real link https://www.threads.com/@jinba_usedcars/post/Dhh4JWiGJbD",
-    "note": "Posted 2026-12-29 18:37 CST via ego lite. Theme petrol-suv."
+    "attempted": "2026-12-30 18:35 CST",
+    "car": "JB-12424 Great Wall Poer 2024 2.4T Passenger Automatic Diesel 4WD, 10,000 km",
+    "result": "complete - published to Threads @jinba_usedcars. Real link https://www.threads.com/@jinba_usedcars/post/DhkcqtjGJ0C",
+    "note": "Posted 2026-12-30 18:35 CST via ego lite. Theme pickup-offroad. Script returned stale link; profile check confirmed new post."
   },
   "posted": [
+    {
+      "stock": "JB-12424",
+      "model": "Great Wall Poer 2024 2.4T Passenger Automatic Diesel 4WD",
+      "mileage_km": 10000,
+      "posted_at": "2026-12-30 18:35 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhkcqtjGJ0C",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-30 18:35 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 771, 2024 Great Wall Poer 2.4T Passenger Automatic Diesel 4WD, 10,000 km, stock JB-12424. Theme pickup-offroad. Dry-run ok (4 imgs / 333 chars); first send returned stale link Dhh4JWiGJbD (12-29 Geely Monjaro); read-only profile check showed new post DhkcqtjGJ0C (1 min) with 4 carousel images 245x183 and full Pickup & Off-Road caption, no price digits, no duplicate."
+    },
     {
       "stock": "JB-12393",
       "model": "Geely Monjaro 2026 Oriental Edition 2.0TD Automatic Premium",
@@ -504,6 +514,17 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12424",
+      "model": "Great Wall Poer 2024 2.4T Passenger Automatic Diesel 4WD",
+      "mileage_km": 10000,
+      "posted_at": "2026-12-30 18:35 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhkcqtjGJ0C",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-30 18:35 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 771, 2024 Great Wall Poer 2.4T Passenger Automatic Diesel 4WD, 10,000 km, stock JB-12424. Theme pickup-offroad. Dry-run ok (4 imgs / 333 chars); first send returned stale link Dhh4JWiGJbD (12-29 Geely Monjaro); read-only profile check showed new post DhkcqtjGJ0C (1 min) with 4 carousel images 245x183 and full Pickup & Off-Road caption, no price digits, no duplicate.",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars"
+    },
+    {
       "stock": "JB-12393",
       "model": "Geely Monjaro 2026 Oriental Edition 2.0TD Automatic Premium",
       "mileage_km": 0,
@@ -788,7 +809,7 @@
       "theme": null
     }
   ],
-  "current_theme": "pickup-offroad",
+  "current_theme": "sedan",
   "theme_order": [
     "phev-suv",
     "ev",
