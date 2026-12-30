@@ -1,0 +1,854 @@
+{
+  "last_run": {
+    "attempted": "2026-12-28 18:52 CST",
+    "car": "JB-12362 AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km",
+    "result": "complete - posted 1 listing to Threads @jinba_usedcars via ego lite browser channel (4 photos + English caption, no price numbers). Real post link https://www.threads.com/@jinba_usedcars/post/DhfUhqWGzlJ (script returned stale link Dhe_f8KG07e; confirmed by read-only profile + post page check: 4 carousel images, full PHEV SUV caption, no price digits, no duplicates).",
+    "note": "Posted 2026-12-28 18:52 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 763, 2026 AITO M7 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km, stock JB-12362. Theme phev-suv (rotation after sedan). Newest phev-suv on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 763 NEW; id 762/761 NEW but older; id 755/754/736 already posted. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 291 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 291 chars) then send; script returned stale link Dhe_f8KG07e (15:44 Qin PLUS post), so verified by read-only profile + post page: new post DhfUhqWGzlJ (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate)."
+  },
+  "posted": [
+    {
+      "stock": "JB-12362",
+      "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
+      "mileage_km": 17000,
+      "posted_at": "2026-12-28 18:52 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhfUhqWGzlJ",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-28 18:52 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 763, 2026 AITO M7 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km, stock JB-12362. Theme phev-suv (rotation after sedan). Newest phev-suv on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 763 NEW; id 762/761 NEW but older; id 755/754/736 already posted. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 291 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 291 chars) then send; script returned stale link Dhe_f8KG07e (15:44 Qin PLUS post), so verified by read-only profile + post page: new post DhfUhqWGzlJ (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate)."
+    },
+    {
+      "stock": "JB-10144",
+      "model": "BYD Qin PLUS 2025 DM-i Smart Driving 55KM",
+      "mileage_km": 10000,
+      "posted_at": "2026-12-28 15:44 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dhe_f8KG07e",
+      "theme": "sedan",
+      "note": "Posted 2026-12-28 15:44 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 491, 2025 BYD Qin PLUS DM-i Smart Driving 55KM Sedan, 10,000 km, stock JB-10144. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 340 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted 2026-12-25, not today). Newest sedan on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id=753 JB-12280 posted; id=748 JB-12239 posted; id=733 JB-12116 and id=732 JB-12115 and id=728 JB-12084 skipped (exact spec dup); id=709 JB-11930 posted; id=688 JB-11774 posted; id=673 JB-11651 posted; id=637 JB-11364 posted; id=672/657/636/597/592/568/549/548/507/506 all exact spec dups of posted Han 2022 EV 40,000km / Qin PLUS 2024 23,000km; id=491 JB-10144 selected (2025 model year DM-i Smart Driving 55KM, 10,000 km - unique spec, never posted). Env note: repo now lives at F:\\Archive_历史归档\\02_历史封存项目\\二手车出口网站 (D: has symlinks only, no .git); git fetch/merge origin/main clean (up to date at 42f8dbb49). ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/340 chars). Send returned '[warn] 已发布但未抓到链接' (url empty) -> read-only profile check confirmed new post Dhe_f8KG07e at 1 min ago; post page shows 4 carousel images (245x183) and full Sedan / 2025 BYD Qin PLUS DM-i Smart Driving 55KM 10,000 km caption, no price digits, no duplicate posts. NOT reposted. current_theme rotated sedan->phev-suv."
+    },
+    {
+      "stock": "JB-11487",
+      "model": "Great Wall Poer 2023 2.0T Passenger Automatic Diesel 4WD GW4D20M",
+      "mileage_km": 8000,
+      "posted_at": "2026-12-25 18:47 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhXmQtzGw_F",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-25 18:47 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 652, 2023 Great Wall Poer 2.0T Passenger Automatic Diesel 4WD GW4D20M Pickup, 8,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 385 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted 2026-12-24, not today). Newest pickup-offroad not in posted/threads_posted/skipped: id=743 JB-12208 already posted 12-12; id=742 JB-12198 skipped 12-20 (dup JB-12043); id=724 JB-12053 skipped 12-02 (dup JB-11898); id=723 JB-12043 already posted; id=704 JB-11898 posted; id=703 JB-11888 posted; id=700/699 dup of JB-11898/JB-11888; id=683/679/667 JB-11733/11702/11601 Tank 300 2023 28,000km dup-spec of posted JB-11888 (same year/model/spec, different mileage only); id=668 JB-11611 posted; id=652 JB-11487 selected (unique diesel 4WD passenger GW4D20M, 8,000 km, not previously posted). Dry-run passed after 2 transient failures (setInputFiles timed out: dialog not yet open after 4s wait) - 3rd attempt 4 attachments/385 chars. Script returned stale link DhU_460G4ui (12-24 Boyue L post) again; read-only profile check confirmed actual new post DhXmQtzGw_F (1 min ago) with 4 carousel images 245x183, full Pickup & Off-Road / Great Wall Poer 8,000 km caption, no price digits, no duplicate posts. current_theme rotated pickup-offroad->sedan."
+    },
+    {
+      "stock": "JB-12321",
+      "model": "Geely Boyue L 2024 Facelift 1.5TD DCT Premium",
+      "mileage_km": 10000,
+      "posted_at": "2026-12-24 18:35 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhU_460G4ui",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-24 18:35 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 758, 2024 Geely Boyue L Facelift 1.5TD DCT Premium Petrol SUV, 10,000 km, stock JB-12321. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 345 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted 2026-12-23, not today). Newest deployed petrol-suv not in posted/threads_posted/skipped: id=759 JB-12331 already posted 12-19; id=758 JB-12321 selected. ego dry-run passed (4 attachments/345 chars) before send. Script returned stale DhSbM-ioKMu (12-23 Yuan PLUS post); read-only profile check confirmed actual new post DhU_460G4ui at 1 min ago with full Petrol SUV/Geely Boyue L Facelift 10,000 km caption, no price digits, no duplicate posts. current_theme rotated petrol-suv->pickup-offroad."
+    },
+    {
+      "stock": "JB-12209",
+      "model": "BYD Yuan PLUS 2022 510KM Flagship",
+      "mileage_km": 46000,
+      "posted_at": "2026-12-23 18:42 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhSbM-ioKMu",
+      "theme": "ev",
+      "note": "Posted 2026-12-23 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 745, 2022 BYD Yuan PLUS 510KM Flagship EV SUV, 46,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 347 chars, no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted 2026-12-22, not today). Newest deployed EV not in posted/threads_posted/skipped: id=748 JB-12239 already posted 12-18; id=747 JB-12229 and id=746 JB-12219 are exact spec duplicates of posted JB-11764 / JB-11909 -> skipped. ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/347 chars) before send. Script returned stale DhP3DbFG_kA (12-22 Li Auto L6 post); read-only profile check showed actual new post DhSbM-ioKMu at 6 min ago with full EV Series/Yuan PLUS 510KM Flagship 46,000 km caption + 4 carousel images, zero price digits, no duplicate posts. current_theme rotated ev->petrol-suv."
+    },
+    {
+      "stock": "JB-12290",
+      "model": "Li Auto L6 2024 Pro",
+      "mileage_km": 38000,
+      "posted_at": "2026-12-22 18:42 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhP3DbFG_kA",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-22 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 754, 2024 Li Auto L6 Pro PHEV SUV, 38,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 350 chars, no price numbers, FOB Price on Request. Same-day second trigger: last_run.attempted was 2026-12-22 11:36 CST (today) but last_run.car JB-11364 was already posted by this automation at 11:36 -> per no-duplicate rule degraded to theme rotation current_theme=phev-suv. Newest deployed PHEV SUV not in posted/threads_posted/skipped; posted Li Auto L6 2024 Pro is 6,000 km so mileage differs. ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/350 chars) before send. Script returned stale DhPGVrvGL6e (11:36 Qin PLUS post); read-only profile check showed actual new post DhP3DbFG_kA at 1 min ago with full PHEV SUV/Li Auto L6 Pro 38,000 km caption, no price digits. current_theme rotated phev-suv->ev."
+    },
+    {
+      "stock": "JB-11364",
+      "model": "BYD Qin PLUS 2023 Champion Edition DM-i 55KM",
+      "mileage_km": 110000,
+      "posted_at": "2026-12-22 11:36 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhPGVrvGL6e",
+      "theme": "sedan",
+      "note": "Posted 2026-12-22 11:36 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 637, 2023 BYD Qin PLUS Champion Edition DM-i 55KM PHEV Sedan, 110,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 343 chars (342 strip), no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted 2026-12-20, not today). Newest deployed sedan not in posted/threads_posted/skipped; all posted Qin PLUS are 2024 Edition (23,000/26,000/39,000 km), this is 2023 Champion Edition 110,000 km - spec differs. Higher-id sedans id=749 JB-12240 (39,000km) and id=733 JB-12116 (39,000km) exact spec duplicates of posted JB-11930 -> skipped. ego dry-run passed (4 attachments/342 chars) before send. Script returned stale DhKs2iyG2al (12-20 Tank 300 post); read-only profile check showed actual new post DhPGVrvGL6e at 1 min ago with full Sedan/Qin PLUS Champion caption, no price digits. current_theme rotated sedan->phev-suv."
+    },
+    {
+      "stock": "JB-11888",
+      "model": "Tank 300 2023 Edition 2.0T",
+      "mileage_km": 76000,
+      "posted_at": "2026-12-20 18:42 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhKs2iyG2al",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-20 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 703, 2023 Tank 300 2.0T Petrol off-road SUV, 76,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 323 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted 2026-12-19, not today). Newest deployed pickup-offroad not in posted/threads_posted/skipped; id=742 JB-12198 Tank 300 2021 56,000km is exact spec duplicate of posted JB-12043 -> skipped. Spec differs from posted Tank 300 2021 56,000km (JB-12043). ego dry-run passed (4 attachments/323 chars) before send. Script returned stale DhIH6epGIGR (12-19 Geely Monjaro post); read-only profile check showed actual new post DhKs2iyG2al at 6 min ago with full Pickup & Off-Road/Tank 300 caption, all feature flags true + no price digits. current_theme rotated pickup-offroad->sedan."
+    },
+    {
+      "stock": "JB-12331",
+      "model": "Geely Monjaro 2024 2.0TD DCT EVO 2WD Edition",
+      "mileage_km": 50000,
+      "posted_at": "2026-12-19 18:42 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhIH6epGIGR",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-19 18:42 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 759, 2024 Geely Monjaro 2.0TD DCT EVO 2WD Edition Petrol SUV, 50,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 323 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted 2026-12-18, not today). Newest deployed petrol-suv not in posted/threads_posted/skipped; spec differs from posted Geely Monjaro 2026 Oriental 2.0TD 7,000 km (JB-12022). ego dry-run passed (4 attachments/323 chars) before send. Script returned stale link DhFjPMbm4sv (12-18 BYD Han post); read-only profile check showed actual new post DhIH6epGIGR at 8 min ago with full Geely Monjaro Petrol SUV caption, all feature flags true + no price digits. current_theme rotated petrol-suv->pickup-offroad."
+    },
+    {
+      "stock": "JB-12239",
+      "model": "BYD Han 2023 EV Champion Edition 605KM Premium",
+      "mileage_km": 55000,
+      "posted_at": "2026-12-18 18:37 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhFjPMbm4sv",
+      "theme": "ev",
+      "note": "Posted 2026-12-18 18:37 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 748, 2023 BYD Han EV Champion Edition 605KM Premium EV Sedan, 55,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 337 chars (336 after strip), no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted 2026-12-17, not today). Newest deployed EV not in posted/threads_posted/skipped; spec differs from posted BYD Han 2022 EV Edition 610KM 4WD Premium 40,000 km (JB-11774). ego dry-run passed (4 attachments/336 chars) before send. Script returned stale link DhC-2MCmDMX (12-17 AITO M7 post, 23 hours ago); read-only profile check showed actual new post DhFjPMbm4sv at 1 min ago with full EV/Han caption, detail page confirmed full caption + 4 images + no price digits. current_theme rotated ev->petrol-suv."
+    },
+    {
+      "stock": "JB-12300",
+      "model": "AITO M7 2026 Range-Extended Ultra 4WD Edition 6-seat 192-line LiDAR",
+      "mileage_km": 11600,
+      "posted_at": "2026-12-17 18:39 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhC-2MCmDMX",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-17 18:39 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 755, 2026 AITO M7 Range-Extended Ultra 4WD Edition 6-seat 192-line LiDAR PHEV SUV, 11,600 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 358 chars, no price numbers, FOB Price on Request. Theme phev-suv per rotation (same-day last_run.car JB-12280 already posted at 11:11 -> do not duplicate). Not in posted/threads_posted/skipped; spec differs from other posted AITO M7 (Max 4WD 5-seat 4,700 km / RWD Plus 6-seat 60,000 km). ego dry-run passed (4 attachments/358 chars) before send after forcing clean space rebuild (p1 renderer hung). Script returned stale link DhCLkIemLzE (11:11 Qin PLUS post); read-only profile (DhC-2MCmDMX at 1 min ago) + detail page (full caption, no price digits) confirmed real post. current_theme rotated phev-suv->ev."
+    },
+    {
+      "stock": "JB-12280",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 26000,
+      "posted_at": "2026-12-17 11:11 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhCLkIemLzE",
+      "theme": "sedan",
+      "note": "Posted 2026-12-17 11:11 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 753, 2024 BYD Qin PLUS Edition DM-i 55KM PHEV Sedan, 26,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2) + caption 312 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted 2026-12-12, not today). Not in posted/threads_posted/skipped; mileage differs from other posted Qin PLUS (23,000 / 39,000 km). ego dry-run passed (4 attachments/312 chars) before send. Script returned stale link Dg2GfoKGHaV (12-12 Great Wall Poer post, 4 days ago) due to profile-fetch timing; read-only profile check showed actual new post DhCLkIemLzE at '1 min ago' with full Sedan/Qin PLUS caption and 4 photos. current_theme rotated sedan->phev-suv."
+    },
+    {
+      "stock": "JB-12208",
+      "model": "Great Wall Poer 2023 2.0T Passenger Automatic Petrol 4WD GW4C20B",
+      "mileage_km": 28000,
+      "posted_at": "2026-12-12 18:36 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dg2GfoKGHaV",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-12 18:36 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 743, 2023 Great Wall Poer 2.0T Passenger Auto Petrol 4WD GW4C20B pickup, 28,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 342 chars (341 after strip), no price numbers, FOB Price on Request. Theme pickup-offroad per theme-rotation (same-day last_run.car JB-12188 already posted at 10:12 -> do not duplicate). Not in posted/threads_posted/skipped. ego dry-run passed (4 attachments/341 chars) before send. Script returned stale link Dg1M0w_kSGY (12-12 10:12 Haval Dargo PLUS) due to profile-fetch timing; read-only profile check confirmed actual new post Dg2GfoKGHaV showing 1 min ago with full Great Wall Poer caption. current_theme rotated pickup-offroad->sedan."
+    },
+    {
+      "stock": "JB-12188",
+      "model": "Haval Dargo PLUS 2023 2.0T 4WD Trend Plus",
+      "mileage_km": 21000,
+      "posted_at": "2026-12-12 10:12 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dg1M0w_kSGY",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-12 10:12 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 744, 2023 Haval Dargo PLUS 2.0T 4WD Trend Plus Petrol SUV, 21,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 367 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted 2026-12-10, not today). Not in posted/threads_posted/skipped. ego dry-run passed (4 attachments/367 chars) before send. Script returned stale link Dgw86nVmMBD (12-10 BYD Seagull) due to profile-fetch timing; read-only profile check confirmed actual new post Dg1M0w_kSGY showing 1 min ago with full Haval Dargo PLUS caption. current_theme rotated petrol-suv->pickup-offroad."
+    },
+    {
+      "stock": "JB-11640",
+      "model": "BYD Seagull 2025 305km Vitality",
+      "mileage_km": 31500,
+      "posted_at": "2026-12-10 18:36 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dgw86nVmMBD",
+      "theme": "ev",
+      "note": "Posted 2026-12-10 18:36 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 671, 2025 BYD Seagull 305km Vitality PHEV? NO - EV, 31,500 km. 4 JPGs (primary+photo-02/03/04, 720x540) + caption 343 chars (342 after strip), no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted was 2026-12-04, not today). 3 sibling EVs id 731/730/729 exact spec duplicates of posted cars -> skipped. ego dry-run passed (4 attachments/342 chars) before send. Script returned stale link DghhvMmG44w (12-04 AITO M7) due to profile-fetch timing; read-only profile check confirmed actual new post Dgw86nVmMBD showing 1 min ago with full Seagull caption. current_theme rotated ev->petrol-suv."
+    },
+    {
+      "stock": "JB-12146",
+      "model": "AITO M7 2024 1.5T RWD Plus Edition 6-seat",
+      "mileage_km": 60000,
+      "posted_at": "2026-12-04 18:45 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DghhvMmG44w",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-04 18:45 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 341 chars, no price numbers, FOB Price on Request. Theme phev-suv per rotation (last_run.attempted was 2026-12-03, not today). Site id 736, 2024 AITO M7 1.5T RWD Plus Edition 6-seat PHEV SUV, 60,000 km. Same-day PHEV SUV siblings id 734 (JB-12126 Li Auto L6 Pro 6,000 km) and id 735 (JB-12136 Li Auto L7 Max 43,000 km) are exact spec duplicates of already-posted JB-11661 / JB-11671 -> excluded and recorded in skipped. AITO M7 here is a different spec (2024 1.5T RWD Plus 6-seat, 60,000 km) from posted AITO M7 2026 Range-Extended Max 4WD 5-seat 4,700 km. Verified detail page + 4 webp RIFF images + primary front view before posting; primary/photo-02 are two similar front views, photo-03 rear 45, photo-04 interior. Not in posted/threads_posted/skipped. Verified on profile + post detail: shown 1 min ago, full caption + 4 photos, link /@jinba_usedcars/post/DghhvMmG44w. current_theme rotated phev-suv->ev."
+    },
+    {
+      "stock": "JB-11651",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 23000,
+      "posted_at": "2026-12-03 18:44 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dge8SmcG-zN",
+      "theme": "sedan",
+      "note": "Posted 2026-12-03 18:44 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 340 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted was 2026-12-02, not today). Site id 673, 2024 BYD Qin PLUS DM-i 55KM PHEV sedan, 23,000 km. Newest site sedans id 732/728 (JB-12115/12084) are exact spec duplicates of already-posted JB-11774 (BYD Han 2022 EV 610KM 4WD Premium, 40,000 km); id 709 (JB-11930 Qin PLUS 39,000 km) already posted; id 693/689 (JB-11806/11775 Qin PLUS 39,000 km) same spec as JB-11930 -> all excluded. Picked newest non-duplicate sedan = JB-11651 (23,000 km differs from posted 39,000 km). Verified detail page + 4 webp RIFF images before posting; primary photo is front 45-degree view. Not in posted/threads_posted/skipped. Verified on profile after post + refresh: shown 1 min ago, full caption + 4 photos, link /@jinba_usedcars/post/Dge8SmcG-zN. current_theme rotated sedan->phev-suv."
+    },
+    {
+      "stock": "JB-12043",
+      "model": "Tank 300 2021 Edition 2.0T",
+      "mileage_km": 56000,
+      "posted_at": "2026-12-02 18:51 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgcYQZ2m23_",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-02 18:51 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 347 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted was 2026-12-01, not today). Site id 723, 2021 Tank 300 2.0T Petrol, 56,000 km. Newest id 724 (JB-12053 Great Wall Poer 2019, 20,000 km) excluded as exact spec duplicate of JB-11898 already posted 2026-11-25. Verified on profile + post detail: shown seconds/min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgcYQZ2m23_. current_theme rotated pickup-offroad->sedan."
+    },
+    {
+      "stock": "JB-12022",
+      "model": "Geely Monjaro 2026 Oriental Edition 2.0TD",
+      "mileage_km": 7000,
+      "posted_at": "2026-12-01 18:52 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgZz5zxG7fy",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-01 18:52 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 359 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted was 2026-11-30, not today). Site id 720, 2026 Geely Monjaro Oriental Edition 2.0TD, Petrol SUV, 7,000 km. Newly deployed 717-720 (all Petrol SUV) verified via detail pages; picked newest id=720 not in posted/threads_posted/skipped. Upgraded local bsk CLI/daemon 0.5.0->0.6.0 this run to fix Chrome extension protocol mismatch (peer=2.0 vs daemon 1.9). Verified on profile: post shown seconds/min ago, full caption + 4 photos, link /@jinba_usedcars/post/DgZz5zxG7fy. current_theme rotated petrol-suv->pickup-offroad."
+    },
+    {
+      "stock": "JB-11909",
+      "model": "BYD Dolphin 2021 401km Edition",
+      "mileage_km": 30000,
+      "posted_at": "2026-11-30 21:24 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgXfZ-QG6uV",
+      "theme": "ev",
+      "note": "Posted 2026-11-30 21:24 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 331 chars, no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted was 2026-11-26, not today). Site id 706, 2021 BYD Dolphin 401km Edition, EV, 30,000 km. Different trim/mileage from posted JB-11754 (405km Fashion 44,000 km) and skipped JB-11630. Verified detail page + 4 webp images. Not in posted/threads_posted/skipped. Verified on profile + post detail: shown 6 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgXfZ-QG6uV. current_theme rotated ev->petrol-suv."
+    },
+    {
+      "stock": "JB-11744",
+      "model": "BYD Yuan PLUS 2022 430KM Premium",
+      "mileage_km": 74000,
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "posted_at": "2026-11-26 18:01 CST",
+      "note": "Posted 2026-11-26 18:01 CST to all four channels via @JinbaCarsBot sendMediaGroup. Media groups: main 14365498409734613 (msgs 61-64), EN 14365498418260981 (msgs 59-62), RU 14365498428102149 (msgs 59-62), ZH 14365498436834805 (msgs 60-63). Theme ev with theme lines. Subscriber counts via getChatMemberCount: all four channels 2 subscribers. Facebook PUBLISHED via Page posts create: post_id 122136405861480929 (first attempt killed by VM service restart before approval card; retry approved). No price numbers used."
+    },
+    {
+      "stock": "JB-11930",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 39000,
+      "posted_at": "2026-11-26 18:41 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgM60MmG3ae",
+      "theme": "sedan",
+      "note": "Posted 2026-11-26 18:41 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 337 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted was yesterday). Site id 709, 2024 BYD Qin PLUS DM-i 55KM PHEV sedan, 39,000 km. Verified detail page + webp RIFF headers before posting. Not in posted/threads_posted/skipped. Verified on profile after refresh: post shown 1 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgM60MmG3ae. current_theme rotated sedan->phev-suv."
+    },
+    {
+      "stock": "JB-11919",
+      "model": "BYD Seagull 2025 305km Vitality",
+      "mileage_km": 51000,
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "posted_at": "2026-11-25 18:01 CST",
+      "note": "Posted 2026-11-25 18:01 CST to all four channels via @JinbaCarsBot sendMediaGroup. Media groups: main 14364807133041245 (msgs 57-60), EN 14364807141818621 (msgs 55-58), RU 14364807153596685 (msgs 55-58), ZH 14364807163227181 (msgs 56-59). Theme ev with theme lines. Subscriber counts via getChatMemberCount: all four channels 2 subscribers. Facebook PUBLISHED via Page posts create: post_id 122136127581480929. No price numbers used."
+    },
+    {
+      "stock": "JB-11898",
+      "model": "Great Wall Poer 2019 2.0T Automatic Petrol 4WD Edition GW4C20B",
+      "mileage_km": 20000,
+      "posted_at": "2026-11-25 18:39 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgKVU9oG480",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-11-25 18:39 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 341 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted was 2026-11-23, not today). Site id 704. Picked newest pickup-offroad car not in posted/threads_posted/skipped. 701-704 now deployed (verified detail page + webp RIFF header), unlike 2026-11-24 when they were not yet live. Same car selected 11-24 but blocked then by Chrome login (only Edge available); today Chrome extension browser 2 logged in. Verified on profile after refresh: post shown 1 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgKVU9oG480. current_theme rotated pickup-offroad->sedan."
+    },
+    {
+      "stock": "JB-11754",
+      "model": "BYD Dolphin 2021 405km Fashion",
+      "mileage_km": 44000,
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "posted_at": "2026-11-24 18:01 CST",
+      "note": "Posted 2026-11-24 18:01 CST to all four channels via @JinbaCarsBot sendMediaGroup. Media groups: main 14364115890345837 (msgs 53-56), EN 14364115898732317 (msgs 51-54), RU 14364115906733077 (msgs 51-54), ZH 14364115914865341 (msgs 52-55). Theme ev with theme lines. Subscriber counts via getChatMemberCount: all four channels 2 subscribers. Facebook NOT published: facebook-cli pages posts create attempted twice; BOTH attempts were killed by VM service restarts before the approval card could be decided (attempt 1 ~18:02 CST, attempt 2 ~19:44 CST). No approval pending afterwards; verified via pages posts list that no JB-11754 post exists on the Page. No price numbers used."
+    },
+    {
+      "stock": "JB-11774",
+      "model": "BYD Han 2022 EV Edition 610KM 4WD Premium",
+      "mileage_km": 40000,
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "posted_at": "2026-11-23 18:01 CST",
+      "note": "Posted 2026-11-23 18:01 CST to all four channels via @JinbaCarsBot sendMediaGroup. Media groups: main 14363424831919613 (msgs 49-52), EN 14363424842729645 (msgs 47-50), RU 14363424852679789 (msgs 47-50), ZH 14363424861388101 (msgs 48-51). Theme ev with theme lines. Subscriber counts via getChatMemberCount: all four channels 2 subscribers. Facebook NOT published: facebook-cli pages posts create triggered the approval card twice; both cards timed out with no user decision (attempt 1 requested 18:01 CST, timed out 19:57 CST; attempt 2 requested 19:57 CST, timed out 21:38 CST). Verified via pages posts list that no JB-11774 post exists on the Page. No price numbers used."
+    },
+    {
+      "stock": "JB-11723",
+      "model": "Haval Dargo PLUS 2026 Hi4 150km Trend Edition",
+      "mileage_km": 2000,
+      "posted_at": "2026-11-23 18:40 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgFL7yBG76F",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-11-23 18:40 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 366 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted was yesterday). Site id 682. Verified on profile: post shown 1 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgFL7yBG76F. current_theme rotated petrol-suv->pickup-offroad."
+    },
+    {
+      "stock": "JB-11764",
+      "model": "BYD Seagull 2025 305km Edition",
+      "mileage_km": 20000,
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "posted_at": "2026-11-22 18:03 CST",
+      "note": "Posted 2026-11-22 18:03 CST to all four channels via @JinbaCarsBot sendMediaGroup. Media groups: main 14362734471682701 (msgs 45-48), EN 14362734480340301 (msgs 43-46), RU 14362734488198125 (msgs 43-46), ZH 14362734496530725 (msgs 44-47). Theme ev with theme lines. Subscriber counts via getChatMemberCount: all four channels 2 subscribers. Facebook PUBLISHED via Page posts create: post_id 122135285421480929. No price numbers used."
+    },
+    {
+      "stock": "JB-11774",
+      "model": "BYD Han 2022 EV Edition 610KM 4WD Premium",
+      "mileage_km": 40000,
+      "posted_at": "2026-11-22 19:00 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgCpJ94G4hx",
+      "theme": "ev",
+      "note": "Posted 2026-11-22 19:00 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 320 chars, no price numbers, FOB Price on Request. Same car theme ev per rotation (last_run.attempted was yesterday). Verified on profile + detail page: post shown 1 min ago, 4 photos, full caption. current_theme rotated ev->petrol-suv."
+    },
+    {
+      "stock": "JB-11529",
+      "model": "Li Auto L6 2024 Max",
+      "mileage_km": 27000,
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "posted_at": "2026-11-21 18:02 CST",
+      "note": "Posted 2026-11-21 ~18:02 CST to all four channels via @JinbaCarsBot sendMediaGroup. Media groups: main 14362042300710709 (msgs 41-44), EN 14362042308700565 (msgs 39-42), RU 14362042316605973 (msgs 39-42), ZH 14362042324390949 (msgs 40-43). Theme phev-suv with theme lines. Subscriber counts via getChatMemberCount: all four channels 2 subscribers. Facebook PUBLISHED via Page posts create: post_id 122134967703480929. No price numbers used."
+    },
+    {
+      "stock": "JB-11529",
+      "model": "Li Auto L6 2024 Max",
+      "mileage_km": 27000,
+      "posted_at": "2026-11-21 18:41 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgACoRlGEoJ",
+      "theme": "phev-suv",
+      "note": "Posted 2026-11-21 18:41 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 349 chars, no price numbers, FOB Price on Request. Same car as today 18:00 Telegram/Facebook post (Koda). Verified on profile: post shown 1 min ago, link /@jinba_usedcars/post/DgACoRlGEoJ. Theme phev-suv per last_run decision; current_theme rotated phev-suv->ev."
+    },
+    {
+      "stock": "JB-11549",
+      "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
+      "mileage_km": 4700,
+      "status": "skipped-telegram-only",
+      "channels": [],
+      "posted_at": "2026-11-20 18:38 CST",
+      "note": "Posted to Threads @jinba_usedcars 2026-11-20 18:38 CST by WorkBuddy (post https://www.threads.com/@jinba_usedcars/post/Df9dQzMGygU). SKIPPED for Telegram by user decision 2026-11-21 17:19 (third identical AITO M7 2026, 4,700 km in 5 days). Do NOT post to Telegram. Do NOT re-post to Threads.",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Df9dQzMGygU"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 6000,
+      "model": "Li Auto L6 2024 Pro",
+      "note": "Posted 2026-11-20 21:04:09-21:04:23 CST to all four channels via @JinbaCarsBot sendMediaGroup (browser route blocked: web.telegram.org approval timed out in detached run). Media groups: main 14361438797475005 (msgs 37-40), EN 14361438845608189 (msgs 35-38), RU 14361438894567141 (msgs 35-38), ZH 14361438904313941 (msgs 36-39). Theme phev-suv with theme lines. Subscriber counts via getChatMemberCount: all four channels 2 subscribers. Facebook NOT published: facebook-cli post create connector_feature_unavailable (terminal for this attempt). No price numbers used.",
+      "posted_at": "2026-11-20 21:04:09-21:04:23 CST",
+      "stock": "JB-11661"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 43000,
+      "model": "Li Auto L7 2025 Max Smart Upgrade",
+      "note": "Posted 2026-11-19 20:49:16-20:50:52 CST to the three @KinbaAutoExport channels via Telegram Web (@KinbaAutoExport login); main channel @usedcarsdealer99 posted 2026-11-19 20:52:41 CST via @JinbaCarsBot sendMediaGroup (Telegram Web had no @ChinaUsedCarExpert login). Media group 14360742087960309, message_ids 33-36. Subscriber counts 2026-11-19 20:49-20:52: all four channels 2 subscribers. No price numbers used.",
+      "posted_at": "2026-11-19 20:49-20:52 CST",
+      "stock": "JB-11671"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 4700,
+      "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
+      "note": "Posted 2026-11-18 18:25-18:26 CST to the three @KinbaAutoExport channels; main channel @usedcarsdealer99 posted 2026-11-18 19:35 CST via @JinbaCarsBot sendMediaGroup (Telegram Web K blank + A client lacks @ChinaUsedCarExpert login). Media group 14360014021295045, first message_id 16.",
+      "posted_at": "2026-11-18 18:25-18:26 CST (3 Kinba channels) + 19:35 CST (main channel via @JinbaCarsBot)",
+      "stock": "JB-11681"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 71000,
+      "model": "Great Wall Poer 2021 2.0T Commercial Automatic Diesel 4WD Long Bed GW4D20M",
+      "posted_at": "2026-11-18 16:31-16:38 CST",
+      "stock": "JB-11611"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 4700,
+      "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
+      "note": "Posted 2026-11-16 11:09:44-11:11:34 CST to the three @KinbaAutoExport channels. Main channel @usedcarsdealer99 backfilled 2026-11-19 ~00:52 CST via @JinbaCarsBot sendMediaGroup (media_group 14360162999011533, message_ids 24-27).",
+      "posted_at": "2026-11-16 11:09 CST (3 Kinba channels) + 2026-11-19 00:52 CST (main channel via @JinbaCarsBot)",
+      "stock": "JB-10858"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 21000,
+      "model": "Li Auto L7 2025 Max Smart Upgrade",
+      "note": "Posted 2026-11-16 19:43:16-19:44:10 CST to the three @KinbaAutoExport channels. Main channel @usedcarsdealer99 backfilled 2026-11-19 ~00:52 CST via @JinbaCarsBot sendMediaGroup (media_group 14360163056228013, message_ids 28-31). Subscriber counts 2026-11-16 19:44: all four channels still 2 subscribers.",
+      "posted_at": "2026-11-16 19:43 CST (3 Kinba channels) + 2026-11-19 00:52 CST (main channel via @JinbaCarsBot)",
+      "stock": "JB-10848"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 4000,
+      "model": "Chery Tiggo 8 PLUS 2025 290TGDI DCT Premium",
+      "note": "Completed 2026-11-14 15:18: main channel posted 2026-11-12 23:17 CST; the other three posted 2026-11-14 15:18 after user re-logged in @KinbaAutoExport via QR.",
+      "posted_at": "2026-11-14 15:18 CST",
+      "stock": "JB-10869"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 38000,
+      "model": "Chery Tiggo 7 PLUS 2023 1.5TCI CVT Edition",
+      "note": "Posted 2026-11-14 15:18:50-15:19:18 to the three @KinbaAutoExport channels. Main channel @usedcarsdealer99 backfilled 2026-11-19 ~00:52 CST via @JinbaCarsBot sendMediaGroup (media_group 14360162933791701, message_ids 20-23).",
+      "posted_at": "2026-11-14 15:19 CST (3 Kinba channels) + 2026-11-19 00:52 CST (main channel via @JinbaCarsBot)",
+      "stock": "JB-10859"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 26000,
+      "model": "Geely Monjaro 2024 2.0TD Automatic 2WD Edition",
+      "posted_at": "2026-11-11",
+      "stock": "JB-10889"
+    },
+    {
+      "channels": [
+        "@usedcarsdealer99",
+        "@JinbaUsedCars",
+        "@KitayAvtoExport",
+        "@ZhongGuoErShouChe"
+      ],
+      "mileage_km": 40000,
+      "model": "Geely Boyue L 2023 1.5TD DCT Premium",
+      "posted_at": "2026-11-11",
+      "stock": "JB-10879"
+    },
+    {
+      "stock": "JB-11539",
+      "model": "Li Auto L7 2025 Max Smart Upgrade",
+      "mileage_km": 43000,
+      "status": "skipped",
+      "channels": [],
+      "posted_at": null,
+      "note": "SKIPPED 2026-11-21 - NOT actually posted. Same spec as JB-11671 (Li Auto L7 2025 Max, 43,000 km) posted Nov 19; would be a duplicate. Listed here only so the picker excludes it. Do NOT post."
+    }
+  ],
+  "threads_posted": [
+    {
+      "stock": "JB-12362",
+      "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
+      "mileage_km": 17000,
+      "posted_at": "2026-12-28 18:52 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhfUhqWGzlJ",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-28 18:52 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 763, 2026 AITO M7 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR, 17,000 km, stock JB-12362. Theme phev-suv (rotation after sedan). Newest phev-suv on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id 763 NEW; id 762/761 NEW but older; id 755/754/736 already posted. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 291 chars, no price numbers, FOB Price on Request. Dry-run ok (4 imgs / 291 chars) then send; script returned stale link Dhe_f8KG07e (15:44 Qin PLUS post), so verified by read-only profile + post page: new post DhfUhqWGzlJ (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate).",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars"
+    },
+    {
+      "stock": "JB-10144",
+      "model": "BYD Qin PLUS 2025 DM-i Smart Driving 55KM",
+      "mileage_km": 10000,
+      "posted_at": "2026-12-28 15:44 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dhe_f8KG07e",
+      "note": "Posted 2026-12-28 15:44 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 491, 2025 BYD Qin PLUS DM-i Smart Driving 55KM Sedan, 10,000 km, stock JB-10144. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 340 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted 2026-12-25, not today). Newest sedan on https://jinbacars.com/en/cars/ not in posted/threads_posted/skipped: id=753 JB-12280 posted; id=748 JB-12239 posted; id=733 JB-12116 and id=732 JB-12115 and id=728 JB-12084 skipped (exact spec dup); id=709 JB-11930 posted; id=688 JB-11774 posted; id=673 JB-11651 posted; id=637 JB-11364 posted; id=672/657/636/597/592/568/549/548/507/506 all exact spec dups of posted Han 2022 EV 40,000km / Qin PLUS 2024 23,000km; id=491 JB-10144 selected (2025 model year DM-i Smart Driving 55KM, 10,000 km - unique spec, never posted). Env note: repo now lives at F:\\Archive_历史归档\\02_历史封存项目\\二手车出口网站 (D: has symlinks only, no .git); git fetch/merge origin/main clean (up to date at 42f8dbb49). ego --whoami OK @jinba_usedcars. Dry-run passed (4 attachments/340 chars). Send returned '[warn] 已发布但未抓到链接' (url empty) -> read-only profile check confirmed new post Dhe_f8KG07e at 1 min ago; post page shows 4 carousel images (245x183) and full Sedan / 2025 BYD Qin PLUS DM-i Smart Driving 55KM 10,000 km caption, no price digits, no duplicate posts. NOT reposted. current_theme rotated sedan->phev-suv."
+    },
+    {
+      "stock": "JB-11487",
+      "model": "Great Wall Poer 2023 2.0T Passenger Automatic Diesel 4WD GW4D20M",
+      "mileage_km": 8000,
+      "posted_at": "2026-12-25 18:47 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhXmQtzGw_F",
+      "note": "Posted 2026-12-25 18:47 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 652, 2023 Great Wall Poer 2.0T Passenger Automatic Diesel 4WD GW4D20M Pickup, 8,000 km. 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 385 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted 2026-12-24, not today). Newest pickup-offroad not in posted/threads_posted/skipped: id=743 JB-12208 already posted 12-12; id=742 JB-12198 skipped 12-20 (dup JB-12043); id=724 JB-12053 skipped 12-02 (dup JB-11898); id=723 JB-12043 already posted; id=704 JB-11898 posted; id=703 JB-11888 posted; id=700/699 dup of JB-11898/JB-11888; id=683/679/667 JB-11733/11702/11601 Tank 300 2023 28,000km dup-spec of posted JB-11888 (same year/model/spec, different mileage only); id=668 JB-11611 posted; id=652 JB-11487 selected (unique diesel 4WD passenger GW4D20M, 8,000 km, not previously posted). Dry-run passed after 2 transient failures (setInputFiles timed out: dialog not yet open after 4s wait) - 3rd attempt 4 attachments/385 chars. Script returned stale link DhU_460G4ui (12-24 Boyue L post) again; read-only profile check confirmed actual new post DhXmQtzGw_F (1 min ago) with 4 carousel images 245x183, full Pickup & Off-Road / Great Wall Poer 8,000 km caption, no price digits, no duplicate posts. current_theme rotated pickup-offroad->sedan."
+    },
+    {
+      "stock": "JB-12321",
+      "model": "Geely Boyue L 2024 Facelift 1.5TD DCT Premium",
+      "mileage_km": 10000,
+      "posted_at": "2026-12-24 18:35 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhU_460G4ui",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-24 18:35 CST to Threads @jinba_usedcars via ego. Site id 758, 2024 Geely Boyue L Facelift 1.5TD DCT Premium Petrol SUV, 10,000 km. 4 JPGs + caption 345 chars, no price numbers. Real post DhU_460G4ui confirmed via read-only profile (1 min ago) with full Petrol SUV/Geely Boyue L Facelift 10,000 km caption, no price digits, after script returned stale DhSbM-ioKMu. Do NOT re-post."
+    },
+    {
+      "stock": "JB-12209",
+      "model": "BYD Yuan PLUS 2022 510KM Flagship",
+      "mileage_km": 46000,
+      "posted_at": "2026-12-23 18:42 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhSbM-ioKMu",
+      "theme": "ev",
+      "note": "Posted 2026-12-23 18:42 CST to Threads @jinba_usedcars via ego. Site id 745, 2022 BYD Yuan PLUS 510KM Flagship EV SUV, 46,000 km. 4 JPGs + caption 347 chars, no price numbers. Real post DhSbM-ioKMu confirmed via read-only profile/post check (6 min ago) with full EV Series/Yuan PLUS 510KM Flagship caption, 4 carousel images, no price digits, after script returned stale DhP3DbFG_kA. Do NOT re-post."
+    },
+    {
+      "stock": "JB-12290",
+      "model": "Li Auto L6 2024 Pro",
+      "mileage_km": 38000,
+      "posted_at": "2026-12-22 18:42 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhP3DbFG_kA",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-22 18:42 CST to Threads @jinba_usedcars via ego. Site id 754, 2024 Li Auto L6 Pro PHEV SUV, 38,000 km. 4 JPGs + caption 350 chars, no price numbers. Real post DhP3DbFG_kA confirmed via read-only profile (1 min ago) with full PHEV SUV/Li Auto L6 Pro 38,000 km caption, no price digits, after script returned stale DhPGVrvGL6e (11:36 Qin PLUS post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-11364",
+      "model": "BYD Qin PLUS 2023 Champion Edition DM-i 55KM",
+      "mileage_km": 110000,
+      "posted_at": "2026-12-22 11:36 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhPGVrvGL6e",
+      "theme": "sedan",
+      "note": "Posted 2026-12-22 11:36 CST to Threads @jinba_usedcars via ego. Site id 637, 2023 BYD Qin PLUS Champion Edition DM-i 55KM PHEV Sedan, 110,000 km. 4 JPGs + caption 342 chars, no price numbers. Real post DhPGVrvGL6e confirmed via read-only profile (1 min ago) with full Sedan/Qin PLUS Champion caption, no price digits, after script returned stale DhKs2iyG2al (12-20 Tank 300 post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-11888",
+      "model": "Tank 300 2023 Edition 2.0T",
+      "mileage_km": 76000,
+      "posted_at": "2026-12-20 18:42 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhKs2iyG2al",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-20 18:42 CST to Threads @jinba_usedcars via ego. Site id 703, 2023 Tank 300 2.0T Petrol off-road SUV, 76,000 km. 4 JPGs + caption 323 chars, no price numbers. Real post DhKs2iyG2al confirmed via read-only profile (6 min ago) with full Pickup & Off-Road/Tank 300 caption, all feature flags true + no price digits, after script returned stale DhIH6epGIGR (12-19 Geely Monjaro post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-12331",
+      "model": "Geely Monjaro 2024 2.0TD DCT EVO 2WD Edition",
+      "mileage_km": 50000,
+      "posted_at": "2026-12-19 18:42 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhIH6epGIGR",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-19 18:42 CST to Threads @jinba_usedcars via ego. Site id 759, 2024 Geely Monjaro 2.0TD DCT EVO 2WD Edition Petrol SUV, 50,000 km. 4 JPGs + caption 323 chars, no price numbers. Real post DhIH6epGIGR confirmed via read-only profile (8 min ago) with full Geely Monjaro Petrol SUV caption, all feature flags true + no price digits, after script returned stale DhFjPMbm4sv (12-18 BYD Han post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-12239",
+      "model": "BYD Han 2023 EV Champion Edition 605KM Premium",
+      "mileage_km": 55000,
+      "posted_at": "2026-12-18 18:37 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhFjPMbm4sv",
+      "theme": "ev",
+      "note": "Posted 2026-12-18 18:37 CST to Threads @jinba_usedcars via ego. Site id 748, 2023 BYD Han EV Champion Edition 605KM Premium EV Sedan, 55,000 km. 4 JPGs + caption 336 chars, no price numbers. Real post DhFjPMbm4sv confirmed via read-only profile (1 min ago) + detail page (full caption, 4 images, no price digits) after script returned stale DhC-2MCmDMX (12-17 AITO M7 post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-12300",
+      "model": "AITO M7 2026 Range-Extended Ultra 4WD Edition 6-seat 192-line LiDAR",
+      "mileage_km": 11600,
+      "posted_at": "2026-12-17 18:39 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhC-2MCmDMX",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-17 18:39 CST to Threads @jinba_usedcars via ego. Site id 755, 2026 AITO M7 Range-Extended Ultra 4WD 6-seat PHEV SUV, 11,600 km. 4 JPGs + caption 358 chars, no price numbers. Real post DhC-2MCmDMX confirmed via read-only profile (1 min ago) + detail page (full AITO M7 caption, no price digits) after script returned stale DhCLkIemLzE (11:11 Qin PLUS post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-12280",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 26000,
+      "posted_at": "2026-12-17 11:11 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhCLkIemLzE",
+      "theme": "sedan",
+      "note": "Posted 2026-12-17 11:11 CST to Threads @jinba_usedcars via ego. Site id 753, 2024 BYD Qin PLUS DM-i 55KM PHEV Sedan, 26,000 km. 4 JPGs + caption 312 chars, no price numbers. Real post DhCLkIemLzE confirmed via read-only profile (1 min ago) + detail page (full Qin PLUS caption, 4 photos) after script returned stale Dg2GfoKGHaV (old Poer post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-12208",
+      "model": "Great Wall Poer 2023 2.0T Passenger Automatic Petrol 4WD GW4C20B",
+      "mileage_km": 28000,
+      "posted_at": "2026-12-12 18:36 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dg2GfoKGHaV",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-12 18:36 CST to Threads @jinba_usedcars via ego. Site id 743, 2023 Great Wall Poer 2.0T 4WD pickup, 28,000 km. 4 JPGs + caption 341 chars, no price numbers. Real post Dg2GfoKGHaV confirmed on profile (1 min ago) after script returned stale link Dg1M0w_kSGY (old Haval Dargo PLUS post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-12188",
+      "model": "Haval Dargo PLUS 2023 2.0T 4WD Trend Plus",
+      "mileage_km": 21000,
+      "posted_at": "2026-12-12 10:12 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dg1M0w_kSGY",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-12 10:12 CST to Threads @jinba_usedcars via ego. Site id 744, 2023 Haval Dargo PLUS 2.0T 4WD Trend Plus Petrol SUV, 21,000 km. 4 JPGs + caption 367 chars, no price numbers. Real post Dg1M0w_kSGY confirmed on profile (1 min ago) after script returned stale link Dgw86nVmMBD (old Seagull post). Do NOT re-post."
+    },
+    {
+      "stock": "JB-11640",
+      "model": "BYD Seagull 2025 305km Vitality",
+      "mileage_km": 31500,
+      "posted_at": "2026-12-10 18:36 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars (ego lite channel)",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dgw86nVmMBD",
+      "theme": "ev",
+      "note": "Posted 2026-12-10 18:36 CST to Threads @jinba_usedcars via ego. Site id 671, 2025 BYD Seagull 305km Vitality, 31,500 km. 4 JPGs + caption 343 chars, no price numbers. Real post Dgw86nVmMBD confirmed on profile (1 min ago) after script returned stale link. Do NOT re-post."
+    },
+    {
+      "stock": "JB-12146",
+      "model": "AITO M7 2024 1.5T RWD Plus Edition 6-seat",
+      "mileage_km": 60000,
+      "posted_at": "2026-12-04 18:45 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DghhvMmG44w",
+      "theme": "phev-suv",
+      "note": "Posted 2026-12-04 18:45 CST to Threads @jinba_usedcars. Site id 736, 2024 AITO M7 1.5T RWD Plus Edition 6-seat PHEV SUV, 60,000 km. 4 JPGs + caption 341 chars, no price numbers. Verified on profile + post detail (1 min ago) and tab URL. Do NOT re-post."
+    },
+    {
+      "stock": "JB-11651",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 23000,
+      "posted_at": "2026-12-03 18:44 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Dge8SmcG-zN",
+      "theme": "sedan",
+      "note": "Posted 2026-12-03 18:44 CST to Threads @jinba_usedcars. Site id 673, 2024 BYD Qin PLUS DM-i 55KM PHEV sedan, 23,000 km. 4 JPGs + caption 340 chars, no price numbers. Verified on profile + after refresh (1 min ago) and tab URL. Do NOT re-post."
+    },
+    {
+      "stock": "JB-12043",
+      "model": "Tank 300 2021 Edition 2.0T",
+      "mileage_km": 56000,
+      "posted_at": "2026-12-02 18:51 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgcYQZ2m23_",
+      "theme": "pickup-offroad",
+      "note": "Posted 2026-12-02 18:51 CST to Threads @jinba_usedcars. Site id 723, 2021 Tank 300 2.0T Petrol, 56,000 km. 4 JPGs + caption 347 chars, no price numbers. Verified on profile + post detail (seconds/min ago) and tab URL. Do NOT re-post."
+    },
+    {
+      "stock": "JB-12022",
+      "model": "Geely Monjaro 2026 Oriental Edition 2.0TD",
+      "mileage_km": 7000,
+      "posted_at": "2026-12-01 18:52 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgZz5zxG7fy",
+      "theme": "petrol-suv",
+      "note": "Posted 2026-12-01 18:52 CST to Threads @jinba_usedcars. Site id 720, 2026 Geely Monjaro Oriental Edition 2.0TD, Petrol SUV, 7,000 km. 4 JPGs + caption 359 chars, no price numbers. Verified on profile (seconds/min ago) + tab URL. Do NOT re-post."
+    },
+    {
+      "stock": "JB-11909",
+      "model": "BYD Dolphin 2021 401km Edition",
+      "mileage_km": 30000,
+      "posted_at": "2026-11-30 21:24 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgXfZ-QG6uV",
+      "theme": "ev",
+      "note": "Posted 2026-11-30 21:24 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 331 chars, no price numbers, FOB Price on Request. Theme ev per rotation (last_run.attempted was 2026-11-26, not today). Site id 706, 2021 BYD Dolphin 401km Edition, EV, 30,000 km. Different trim/mileage from posted JB-11754 (405km Fashion 44,000 km) and skipped JB-11630. Verified detail page + 4 webp images. Not in posted/threads_posted/skipped. Verified on profile + post detail: shown 6 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgXfZ-QG6uV. current_theme rotated ev->petrol-suv."
+    },
+    {
+      "stock": "JB-11930",
+      "model": "BYD Qin PLUS 2024 Edition DM-i 55KM",
+      "mileage_km": 39000,
+      "posted_at": "2026-11-26 18:41 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgM60MmG3ae",
+      "note": "Posted 2026-11-26 18:41 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 337 chars, no price numbers, FOB Price on Request. Theme sedan per rotation (last_run.attempted was yesterday). Site id 709, 2024 BYD Qin PLUS DM-i 55KM PHEV sedan, 39,000 km. Verified detail page + webp RIFF headers before posting. Not in posted/threads_posted/skipped. Verified on profile after refresh: post shown 1 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgM60MmG3ae. current_theme rotated sedan->phev-suv."
+    },
+    {
+      "stock": "JB-11898",
+      "model": "Great Wall Poer 2019 2.0T Automatic Petrol 4WD Edition GW4C20B",
+      "mileage_km": 20000,
+      "posted_at": "2026-11-25 18:39 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgKVU9oG480",
+      "note": "Posted 2026-11-25 18:39 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 341 chars, no price numbers, FOB Price on Request. Theme pickup-offroad per rotation (last_run.attempted was 2026-11-23, not today). Site id 704. Picked newest pickup-offroad car not in posted/threads_posted/skipped. 701-704 now deployed (verified detail page + webp RIFF header), unlike 2026-11-24 when they were not yet live. Same car selected 11-24 but blocked then by Chrome login (only Edge available); today Chrome extension browser 2 logged in. Verified on profile after refresh: post shown 1 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgKVU9oG480. current_theme rotated pickup-offroad->sedan."
+    },
+    {
+      "stock": "JB-11723",
+      "model": "Haval Dargo PLUS 2026 Hi4 150km Trend Edition",
+      "mileage_km": 2000,
+      "posted_at": "2026-11-23 18:40 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgFL7yBG76F",
+      "note": "Posted 2026-11-23 18:40 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 366 chars, no price numbers, FOB Price on Request. Theme petrol-suv per rotation (last_run.attempted was yesterday). Site id 682. Verified on profile: post shown 1 min ago, 4 photos, full caption, link /@jinba_usedcars/post/DgFL7yBG76F. current_theme rotated petrol-suv->pickup-offroad."
+    },
+    {
+      "stock": "JB-11774",
+      "model": "BYD Han 2022 EV Edition 610KM 4WD Premium",
+      "mileage_km": 40000,
+      "posted_at": "2026-11-22 19:00 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgCpJ94G4hx",
+      "note": "Posted 2026-11-22 19:00 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 320 chars, no price numbers, FOB Price on Request. Same car theme ev per rotation (last_run.attempted was yesterday). Verified on profile + detail page: post shown 1 min ago, 4 photos, full caption. current_theme rotated ev->petrol-suv."
+    },
+    {
+      "stock": "JB-11529",
+      "model": "Li Auto L6 2024 Max",
+      "mileage_km": 27000,
+      "posted_at": "2026-11-21 18:41 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DgACoRlGEoJ",
+      "note": "Posted 2026-11-21 18:41 CST to Threads @jinba_usedcars via clipboard-paste of 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540). Caption 349 chars, no price numbers, FOB Price on Request. Same car as today 18:00 Telegram/Facebook post (Koda). Verified on profile: post shown 1 min ago, link /@jinba_usedcars/post/DgACoRlGEoJ. Theme phev-suv per last_run decision; current_theme rotated phev-suv->ev."
+    },
+    {
+      "stock": "JB-11661",
+      "model": "Li Auto L6 2024 Pro",
+      "mileage_km": 6000,
+      "posted_at": "2026-11-20 afternoon CST",
+      "posted_by": "user manually to Threads @jinba_usedcars",
+      "note": "User manually posted JB-11661 to Threads on 2026-11-20 (confirmed 15:13 CST). WorkBuddy MUST NOT re-post this car to Threads at 18:30. The 18:00 Telegram + Facebook cron STILL posts JB-11661 (different platforms, not a duplicate)."
+    },
+    {
+      "stock": "JB-11549",
+      "model": "AITO M7 2026 Range-Extended Max 4WD Edition 5-seat 192-line LiDAR",
+      "mileage_km": 4700,
+      "posted_at": "2026-11-20 18:38 CST",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/Df9dQzMGygU",
+      "note": "WorkBuddy posted JB-11549 to Threads 2026-11-20 18:38 CST. Do NOT re-post to Threads. Skipped for Telegram by user decision 2026-11-21.",
+      "theme": null
+    }
+  ],
+  "current_theme": "ev",
+  "theme_order": [
+    "phev-suv",
+    "ev",
+    "petrol-suv",
+    "pickup-offroad",
+    "sedan"
+  ],
+  "skipped": [
+    {
+      "stock": "JB-12229",
+      "reason": "Site id 747, BYD Seagull 2025 Smart Driving 305km Edition, 20,000 km - exact spec duplicate of JB-11764 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-23 18:42 CST"
+    },
+    {
+      "stock": "JB-12219",
+      "reason": "Site id 746, BYD Dolphin 2021 401km Edition, 30,000 km - exact spec duplicate of JB-11909 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-23 18:42 CST"
+    },
+    {
+      "stock": "JB-12240",
+      "reason": "Site id 749, BYD Qin PLUS 2024 Edition DM-i 55KM, 39,000 km - exact spec duplicate of JB-11930 already posted to Threads 2026-11-26. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-22 11:36 CST"
+    },
+    {
+      "stock": "JB-12116",
+      "reason": "Site id 733, BYD Qin PLUS 2024 Edition DM-i 55KM, 39,000 km - exact spec duplicate of JB-11930 already posted to Threads 2026-11-26. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-22 11:36 CST"
+    },
+    {
+      "stock": "JB-12198",
+      "reason": "Site id 742, Tank 300 2021 Edition 2.0T, 56,000 km - exact spec duplicate of JB-12043 already posted to Threads 2026-12-02. Excluded from pickup-offroad selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-20 18:42 CST"
+    },
+    {
+      "stock": "JB-12105",
+      "reason": "Site id 731, BYD Seagull 2025 305km Vitality, 51,000 km - exact spec duplicate of JB-11919 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-10 18:36 CST"
+    },
+    {
+      "stock": "JB-12095",
+      "reason": "Site id 730, BYD Dolphin 2021 401km Edition, 30,000 km - exact spec duplicate of JB-11909 already posted to Threads. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-10 18:36 CST"
+    },
+    {
+      "stock": "JB-12085",
+      "reason": "Site id 729, BYD Yuan PLUS 2022 430KM Premium, 74,000 km - exact spec duplicate of JB-11744 already posted. Excluded from ev selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-10 18:36 CST"
+    },
+    {
+      "stock": "JB-12126",
+      "reason": "Site id 734, Li Auto L6 2024 Pro, 6,000 km - exact spec duplicate of JB-11661 already posted to Threads. Excluded from phev-suv selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-04 18:45 CST"
+    },
+    {
+      "stock": "JB-12136",
+      "reason": "Site id 735, Li Auto L7 2025 Max Smart Upgrade, 43,000 km - exact spec duplicate of JB-11671 already posted and JB-11539 already skipped. Excluded from phev-suv selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-04 18:45 CST"
+    },
+    {
+      "stock": "JB-12115",
+      "reason": "Site id 732, BYD Han 2022 EV Edition 610KM 4WD Premium, 40,000 km - exact spec duplicate of JB-11774 already posted to Threads 2026-11-22. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-03 18:44 CST"
+    },
+    {
+      "stock": "JB-12084",
+      "reason": "Site id 728, BYD Han 2022 EV Edition 610KM 4WD Premium, 40,000 km - exact spec duplicate of JB-11774 already posted to Threads 2026-11-22. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-03 18:44 CST"
+    },
+    {
+      "stock": "JB-11806",
+      "reason": "Site id 693, BYD Qin PLUS 2024 DM-i 55KM, 39,000 km - exact spec duplicate of JB-11930 already posted to Threads 2026-11-26. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-03 18:44 CST"
+    },
+    {
+      "stock": "JB-11775",
+      "reason": "Site id 689, BYD Qin PLUS 2024 DM-i 55KM, 39,000 km - exact spec duplicate of JB-11930 already posted to Threads 2026-11-26. Excluded from sedan selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-03 18:44 CST"
+    },
+    {
+      "stock": "JB-12053",
+      "reason": "Site id 724, Great Wall Poer 2019 2.0T 4WD, 20,000 km — exact spec duplicate of JB-11898 already posted to Threads 2026-11-25. Excluded from pickup-offroad selection to avoid duplicate listing.",
+      "skipped_at": "2026-12-02 18:51 CST"
+    },
+    {
+      "stock": "JB-11549",
+      "reason": "User decision 2026-11-21 17:19: third identical AITO M7 2026, 4,700 km in 5 days",
+      "skipped_at": "2026-11-21 17:19 CST"
+    },
+    {
+      "stock": "JB-11539",
+      "reason": "Same spec as JB-11671 posted Nov 19 (Li Auto L7 2025 Max, 43,000 km); would be a duplicate",
+      "skipped_at": "2026-11-21 17:19 CST"
+    },
+    {
+      "stock": "JB-11630",
+      "reason": "Same spec as JB-11754 posted Nov 24 (BYD Dolphin 2021 405km Fashion, 44,000 km); would be a duplicate",
+      "skipped_at": "2026-11-24 18:01 CST"
+    },
+    {
+      "stock": "JB-11929",
+      "reason": "Same spec as JB-11774 posted Nov 23 (BYD Han 2022 EV Edition 610KM 4WD Premium, 40,000 km); would be a duplicate",
+      "skipped_at": "2026-11-25 18:01 CST"
+    }
+  ]
+}

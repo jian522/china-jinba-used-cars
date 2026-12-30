@@ -153,12 +153,24 @@ def main() -> int:
     #       (a) 导出候选清单 + 拼图 → 供 Agent/人工目检
     #       (b) 读取 picks JSON 落地（存在才执行）
     #     当天批次的车 id 从 added 里的 stock_id 反查。
-    code, out = run([PY, str(ROOT / "scripts/cover_auto.py"), "--export",
-                     "--json", str(ROOT / ".workbuddy/cover_auto/candidates.json")])
-    print(f"[封面候选] exit={code}")
+    picks_file = ROOT / ".workbuddy" / "cover_auto" / "picks.json"
+    # 昨日 picks 不得沿用到今日批次：存在则挪到备份
+    if picks_file.is_file():
+        picks_file.replace(picks_file.with_name(
+            f"picks.prev-{today.replace('-', '')}.json"))
+    # 仅导出当日新增车辆的候选，避免重抓历史车目录（也避开安全层批量删除拦截）
+    _data = json.loads(DATA.read_text(encoding="utf-8"))
+    _added_set = set(added)
+    _ids = [str(v["id"]) for v in _data if v.get("stock_id") in _added_set]
+    if _ids:
+        code, out = run([PY, str(ROOT / "scripts/cover_auto.py"), "--export",
+                         "--id", ",".join(_ids),
+                         "--json", str(ROOT / ".workbuddy/cover_auto/candidates.json")])
+    else:
+        code, out = 1, "未解析到当日车辆 id"
+    print(f"[封面候选] exit={code} ids={','.join(_ids)}")
     cand_png = ROOT / ".workbuddy" / "cover_auto" / "candidates.png"
     print(f"  候选拼图 → {cand_png}")
-    picks_file = ROOT / ".workbuddy" / "cover_auto" / "picks.json"
     if picks_file.is_file():
         code, out = run([PY, str(ROOT / "scripts/cover_auto.py"),
                          "--picks", str(picks_file), "--commit"])
