@@ -226,8 +226,17 @@ def main() -> int:
     # 6b) Cloudflare Pages 现网部署（2026-09-10 起 jinbacars.com 由 CF Pages 服务，
     #     push_api 只同步 GitHub 备份仓库；漏掉这步新车不会出现在现网）
     code, out = run([PY, str(ROOT / "scripts/deploy_pages.py")])
-    cf_ok = code == 0 and "Deployment complete" in out
-    print(f"[CF部署] exit={code} {'✅ 现网已更新' if cf_ok else '❌ 失败'}")
+    # wrangler 已 "Deployment complete" 但后续 cache purge 401（API token 无
+    # purge 权限，长期存在）时 deploy_pages.py 返回非 0；此时现网已更新，
+    # 记为 deployed_purge_incomplete，继续 IndexNow，不被误判为部署失败。
+    purge_incomplete = (code != 0 and "Deployment complete" in out
+                        and "CACHE REFRESH INCOMPLETE" in out)
+    cf_ok = (code == 0 or purge_incomplete) and "Deployment complete" in out
+    if cf_ok:
+        print(f"[CF部署] exit={code} ✅ 现网已更新"
+              + ("（cache purge 未完成，token 权限受限）" if purge_incomplete else ""))
+    else:
+        print(f"[CF部署] exit={code} ❌ 失败")
     if not cf_ok:
         print(out[-800:])
         print(json.dumps({"date": today, "batch": batch, "uploaded": len(added),
@@ -237,7 +246,8 @@ def main() -> int:
 
     result = {"date": today, "batch": batch, "uploaded": len(added),
               "stocks": added, "targets": picks, "git_commit": deployed,
-              "cf_deployed": True, "status": "deployed"}
+              "cf_deployed": True,
+              "status": "deployed-purge-incomplete" if purge_incomplete else "deployed"}
     print(json.dumps(result, ensure_ascii=False))
     return 0
 
