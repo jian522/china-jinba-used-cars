@@ -61,9 +61,13 @@ def max_stock_num() -> int:
 
 
 def pick_targets(n: int) -> list[str]:
-    """按日期轮换取 n 个车型：起点 = (当年第几天 × STEP) % len(pool)。"""
-    doy = date.today().timetuple().tm_yday
-    start = (doy * STEP) % len(TARGETS_POOL)
+    """按连续日序轮换取 n 个车型：起点 = (自 2026-01-01 起第几天 × STEP) % len(pool)。
+
+    用连续日序而非当年第几天，避免跨年时起点归零导致连续两天推同车型
+    （2027-01-01 曾与 2026-12-31 同为 start=5）。
+    """
+    day_index = (date.today() - date(2026, 1, 1)).days + 1
+    start = (day_index * STEP) % len(TARGETS_POOL)
     return [TARGETS_POOL[(start + i) % len(TARGETS_POOL)] for i in range(n)]
 
 
