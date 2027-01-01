@@ -1,11 +1,21 @@
 {
   "last_run": {
-    "attempted": "2026-12-31 18:33 CST",
-    "car": "JB-12455 BYD Han 2022 DM-i 121KM Premium, 83699 km",
-    "result": "complete - published to Threads @jinba_usedcars. Real link https://www.threads.com/@jinba_usedcars/post/DhnBXxmGM23",
-    "note": "Posted 2026-12-31 18:33 CST via ego lite. Theme sedan. Script returned stale link DhkcqtjGJ0C; read-only profile + post check confirmed new post DhnBXxmGM23 (4 carousel images, full caption, no price digits)."
+    "attempted": "2027-01-01 18:34 CST",
+    "car": "JB-12486 AITO M7 2024 1.5T RWD Ultra Edition 6-seat, 12000 km",
+    "result": "complete - published to Threads @jinba_usedcars. Real link https://www.threads.com/@jinba_usedcars/post/DhpmM_lmEdg",
+    "note": "Posted 2027-01-01 18:34 CST via ego lite. Theme phev-suv. Script returned stale link DhnBXxmGM23; read-only profile + post check confirmed new post DhpmM_lmEdg (4 carousel images, full caption, no price digits)."
   },
   "posted": [
+    {
+      "stock": "JB-12486",
+      "model": "AITO M7 2024 1.5T RWD Ultra Edition 6-seat",
+      "mileage_km": 12000,
+      "posted_at": "2027-01-01 18:34 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhpmM_lmEdg",
+      "theme": "phev-suv",
+      "note": "Posted 2027-01-01 18:34 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 779, 2024 AITO M7 1.5T RWD Ultra Edition 6-seat, 12,000 km, stock JB-12486. Theme phev-suv (newest PHEV SUV on https://jinbacars.com/en/cars/; no exact spec duplicate in posted/threads_posted/skipped). 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 351 chars, no price digits, FOB Price on Request. Dry-run ok (4 imgs / 351 chars); send returned stale link DhnBXxmGM23 (12-31 post), read-only profile + post check confirmed new post DhpmM_lmEdg (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate)."
+    },
     {
       "stock": "JB-12455",
       "model": "BYD Han 2022 DM-i 121KM Premium",
@@ -524,6 +534,17 @@
   ],
   "threads_posted": [
     {
+      "stock": "JB-12486",
+      "model": "AITO M7 2024 1.5T RWD Ultra Edition 6-seat",
+      "mileage_km": 12000,
+      "posted_at": "2027-01-01 18:34 CST",
+      "platform": "threads",
+      "threads_url": "https://www.threads.com/@jinba_usedcars/post/DhpmM_lmEdg",
+      "theme": "phev-suv",
+      "note": "Posted 2027-01-01 18:34 CST to Threads @jinba_usedcars via ego lite browser channel (ego_threads_publish.py, no clipboard). Site id 779, 2024 AITO M7 1.5T RWD Ultra Edition 6-seat, 12,000 km, stock JB-12486. Theme phev-suv (newest PHEV SUV on https://jinbacars.com/en/cars/; no exact spec duplicate in posted/threads_posted/skipped). 4 JPGs (primary+photo-02/03/04, ffmpeg -q:v 2, 720x540) + caption 351 chars, no price digits, FOB Price on Request. Dry-run ok (4 imgs / 351 chars); send returned stale link DhnBXxmGM23 (12-31 post), read-only profile + post check confirmed new post DhpmM_lmEdg (1 min, 4 carousel images 245x183, full PHEV SUV caption, no price digits, no duplicate).",
+      "posted_by": "WorkBuddy to Threads @jinba_usedcars"
+    },
+    {
       "stock": "JB-12455",
       "model": "BYD Han 2022 DM-i 121KM Premium",
       "mileage_km": 83699,
@@ -830,7 +851,7 @@
       "theme": null
     }
   ],
-  "current_theme": "phev-suv",
+  "current_theme": "ev",
   "theme_order": [
     "phev-suv",
     "ev",
